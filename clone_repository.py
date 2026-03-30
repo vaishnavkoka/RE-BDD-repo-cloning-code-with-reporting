@@ -632,34 +632,30 @@ class GitHubRepositoryCloner:
         
         return bdd_analysis
     
-    def count_git_commits(self, repo_path, branch='HEAD'):
+    def count_git_commits(self, owner, repo):
         """
-        Count commits in the repository.
+        Count total commits in the repository via GitHub API.
+        Note: Using API instead of local git count because shallow clones only have 1 commit.
         
         Args:
-            repo_path (str): Path to cloned repository
-            branch (str): Branch to count commits from
+            owner (str): Repository owner
+            repo (str): Repository name
             
         Returns:
-            int: Number of commits
+            int: Total number of commits
         """
         try:
-            with tqdm(total=100, desc="📈 Counting commits", unit="%", leave=False) as pbar:
-                pbar.update(20)
-                
-                result = subprocess.run(
-                    ['git', 'rev-list', '--count', branch],
-                    cwd=repo_path,
-                    capture_output=True,
-                    text=True,
-                    timeout=10
-                )
-                
-                pbar.update(80)
-                
-                if result.returncode == 0:
-                    pbar.update(100)
-                    return int(result.stdout.strip())
+            url = f"{self.github_api}/repos/{owner}/{repo}/commits"
+            response = requests.get(url, headers=self._headers, timeout=10, params={'per_page': 1})
+            if response.status_code == 200:
+                # Get total commit count from link headers (same as Activity)
+                link_header = response.headers.get('Link', '')
+                if 'last' in link_header:
+                    import re
+                    match = re.search(r'page=(\d+)>; rel="last"', link_header)
+                    if match:
+                        return int(match.group(1))
+                return 1  # If no pagination, at least 1 commit
         except:
             pass
         
@@ -825,9 +821,8 @@ class GitHubRepositoryCloner:
         return count
     
     def count_deployments(self, repo_path):
-        """Count deployment/CI-CD configuration files."""
+        """Count deployment/CI-CD configuration files and workflow files."""
         ci_files = [
-            '.github/workflows',
             'Jenkinsfile',
             '.gitlab-ci.yml',
             'cloudbuild.yaml',
@@ -840,9 +835,17 @@ class GitHubRepositoryCloner:
         count = 0
         try:
             repo_path = Path(repo_path)
+            
+            # Count CI/CD config files
             for ci_file in ci_files:
                 if (repo_path / ci_file).exists():
                     count += 1
+            
+            # Count GitHub Actions workflow files (.github/workflows/*.yml|*.yaml)
+            workflows_dir = repo_path / '.github' / 'workflows'
+            if workflows_dir.exists() and workflows_dir.is_dir():
+                workflow_files = list(workflows_dir.glob('*.yml')) + list(workflows_dir.glob('*.yaml'))
+                count += len(workflow_files)
         except:
             pass
         return count
@@ -1228,8 +1231,8 @@ class GitHubRepositoryCloner:
             # Analyze BDD content
             bdd_analysis = self.analyze_bdd_content(str(repo_path))
             
-            # Count commits
-            commit_count = self.count_git_commits(str(repo_path), branch)
+            # Count commits via GitHub API (local git count won't work with shallow clones)
+            commit_count = self.count_git_commits(owner, repo)
             
             print("✅ Metadata collection complete")
             
