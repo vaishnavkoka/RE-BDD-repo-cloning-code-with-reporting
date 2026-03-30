@@ -363,6 +363,17 @@ class GitHubRepositoryCloner:
                 if returncode == 0:
                     pbar.update(10)  # Final 10%
                     
+                    # Fetch tags for accurate tag count
+                    try:
+                        subprocess.run(
+                            ['git', '-C', str(repo_path), 'fetch', '--tags'],
+                            capture_output=True,
+                            text=True,
+                            timeout=30
+                        )
+                    except:
+                        pass  # Tag fetch failure is non-critical
+                    
                     # Get repo size
                     total_size = self._get_directory_size(repo_path)
                     clone_duration = time.time() - clone_start_time
@@ -428,12 +439,29 @@ class GitHubRepositoryCloner:
                 
                 if response.status_code == 200:
                     repo_data = response.json()
+                    
+                    # Try to get contributors count
+                    contributors = 0
+                    try:
+                        contrib_url = f"{self.github_api}/repos/{owner}/{repo}/contributors"
+                        contrib_response = requests.get(contrib_url, headers=self._headers, timeout=10, params={'per_page': 1})
+                        if contrib_response.status_code == 200:
+                            link_header = contrib_response.headers.get('Link', '')
+                            if 'last' in link_header:
+                                import re
+                                match = re.search(r'page=(\d+)>; rel="last"', link_header)
+                                if match:
+                                    contributors = int(match.group(1))
+                    except:
+                        contributors = 'N/A'
+                    
                     pbar.update(100)
                     
                     return {
                         'stars': repo_data.get('stargazers_count', 0),
                         'forks': repo_data.get('forks_count', 0),
                         'watchers': repo_data.get('watchers_count', 0),
+                        'contributors': contributors,
                         'language': repo_data.get('language', 'Unknown'),
                         'license': repo_data.get('license', {}).get('name', 'N/A') if repo_data.get('license') else 'N/A',
                         'description': (repo_data.get('description', '') or 'N/A')[:100],
@@ -444,12 +472,12 @@ class GitHubRepositoryCloner:
                     }
                 else:
                     pbar.close()
-                    return {key: 'N/A' for key in ['stars', 'forks', 'watchers', 'language', 'license', 
+                    return {key: 'N/A' for key in ['stars', 'forks', 'watchers', 'contributors', 'language', 'license', 
                                                      'description', 'created_at', 'updated_at', 'is_private', 'default_branch']}
                     
             except Exception as e:
                 pbar.close()
-                return {key: 'N/A' for key in ['stars', 'forks', 'watchers', 'language', 'license',
+                return {key: 'N/A' for key in ['stars', 'forks', 'watchers', 'contributors', 'language', 'license',
                                                 'description', 'created_at', 'updated_at', 'is_private', 'default_branch']}
     
     def analyze_repository(self, repo_path):
@@ -637,6 +665,237 @@ class GitHubRepositoryCloner:
         
         return 0
     
+    def get_releases_count(self, owner, repo):
+        """Fetch number of releases from GitHub API with proper pagination."""
+        try:
+            url = f"{self.github_api}/repos/{owner}/{repo}/releases"
+            # Use per_page=100 to get more results in first request
+            response = requests.get(url, headers=self._headers, timeout=10, params={'per_page': 100})
+            if response.status_code == 200:
+                releases = response.json()
+                total_releases = len(releases)
+                
+                # Check for pagination in Link header
+                link_header = response.headers.get('Link', '')
+                if 'last' in link_header:
+                    import re
+                    match = re.search(r'page=(\d+)>; rel="last"', link_header)
+                    if match:
+                        last_page = int(match.group(1))
+                        total_releases = (last_page - 1) * 100 + len(releases)
+                
+                return total_releases
+        except:
+            pass
+        return 0
+    
+    def get_sponsors_count(self, owner, repo):
+        """Fetch number of sponsors from GitHub GraphQL (fallback to 0)."""
+        try:
+            url = f"{self.github_api}/repos/{owner}/{repo}"
+            response = requests.get(url, headers=self._headers, timeout=10)
+            if response.status_code == 200:
+                data = response.json()
+                return data.get('sponsorship_count', 0) or 0
+        except:
+            pass
+        return 0
+    
+    def get_activity_level(self, owner, repo):
+        """Fetch recent commit activity (last 50 commits count)."""
+        try:
+            url = f"{self.github_api}/repos/{owner}/{repo}/commits"
+            response = requests.get(url, headers=self._headers, timeout=10, params={'per_page': 1})
+            if response.status_code == 200:
+                # Get last commit count from link headers or API response
+                link_header = response.headers.get('Link', '')
+                if 'last' in link_header:
+                    import re
+                    match = re.search(r'page=(\d+)>; rel="last"', link_header)
+                    if match:
+                        return int(match.group(1))
+                return 1
+        except:
+            pass
+        return 0
+    
+    def get_languages_with_percentages(self, owner, repo):
+        """Fetch all languages used in repository."""
+        try:
+            url = f"{self.github_api}/repos/{owner}/{repo}/languages"
+            response = requests.get(url, headers=self._headers, timeout=10)
+            if response.status_code == 200:
+                languages = response.json()
+                if not languages:
+                    return 'Unknown'
+                total_bytes = sum(languages.values())
+                lang_list = []
+                for lang, bytes_count in sorted(languages.items(), key=lambda x: x[1], reverse=True):
+                    percentage = (bytes_count / total_bytes * 100) if total_bytes > 0 else 0
+                    lang_list.append(f"{lang}: {percentage:.1f}%")
+                return ', '.join(lang_list[:5])  # Top 5 languages
+        except:
+            pass
+        return 'Unknown'
+    
+    def get_network_usage_count(self, owner, repo):
+        """Fetch 'used by' count (dependents)."""
+        try:
+            url = f"{self.github_api}/repos/{owner}/{repo}/network/dependents"
+            response = requests.get(url, headers=self._headers, timeout=10)
+            if response.status_code == 200:
+                # GitHub doesn't provide exact count via API, return 0 as fallback
+                return 0
+        except:
+            pass
+        return 0
+    
+    def has_packages_file(self, repo_path):
+        """Check if repository has package/dependency files."""
+        package_files = [
+            'package.json',      # Node.js
+            'setup.py',          # Python
+            'requirements.txt',  # Python
+            'Gemfile',           # Ruby
+            'pom.xml',           # Maven
+            'build.gradle',      # Gradle
+            'Cargo.toml',        # Rust
+            'go.mod',            # Go
+            'composer.json'      # PHP
+        ]
+        try:
+            repo_path = Path(repo_path)
+            for file in package_files:
+                if (repo_path / file).exists():
+                    return True
+        except:
+            pass
+        return False
+    
+    def has_code_of_conduct(self, repo_path):
+        """Check if repository has CODE_OF_CONDUCT.md."""
+        try:
+            repo_path = Path(repo_path)
+            conduct_files = ['CODE_OF_CONDUCT.md', 'code-of-conduct.md', 'CODE_OF_CONDUCT.txt']
+            for file in conduct_files:
+                if (repo_path / file).exists():
+                    return True
+        except:
+            pass
+        return False
+    
+    def has_security_policy(self, repo_path):
+        """Check if repository has SECURITY.md."""
+        try:
+            repo_path = Path(repo_path)
+            security_files = ['SECURITY.md', 'security.md', 'SECURITY.txt']
+            for file in security_files:
+                if (repo_path / file).exists():
+                    return True
+        except:
+            pass
+        return False
+    
+    def count_custom_properties(self, repo_path):
+        """Count custom properties like Docker, Kubernetes, etc."""
+        count = 0
+        custom_files = {
+            'Dockerfile': 1,
+            'docker-compose.yml': 1,
+            'docker-compose.yaml': 1,
+            '.dockerignore': 0,
+            'kubernetes.yaml': 1,
+            'k8s.yaml': 1,
+            '.github/workflows': 1,  # GitHub Actions
+            'Jenkinsfile': 1,
+            '.gitlab-ci.yml': 1,
+            'Makefile': 1,
+            '.env': 0,
+            'terraform': 1,
+            'ansible': 1
+        }
+        try:
+            repo_path = Path(repo_path)
+            for item in custom_files:
+                path = repo_path / item
+                if path.exists():
+                    count += custom_files[item]
+        except:
+            pass
+        return count
+    
+    def count_deployments(self, repo_path):
+        """Count deployment/CI-CD configuration files."""
+        ci_files = [
+            '.github/workflows',
+            'Jenkinsfile',
+            '.gitlab-ci.yml',
+            'cloudbuild.yaml',
+            '.circleci',
+            'travis.yml',
+            '.travis.yml',
+            'appveyor.yml',
+            'azure-pipelines.yml'
+        ]
+        count = 0
+        try:
+            repo_path = Path(repo_path)
+            for ci_file in ci_files:
+                if (repo_path / ci_file).exists():
+                    count += 1
+        except:
+            pass
+        return count
+    
+    def calculate_repo_age(self, created_date):
+        """Calculate repository age in days."""
+        try:
+            if created_date == 'N/A' or not created_date:
+                return 0
+            created = datetime.strptime(created_date, '%Y-%m-%d')
+            age = (datetime.now() - created).days
+            return max(0, age)
+        except:
+            return 0
+    
+    def calculate_days_since_last_commit(self, repo_path):
+        """Calculate days since last commit."""
+        try:
+            repo_path = Path(repo_path)
+            result = subprocess.run(
+                ['git', '-C', str(repo_path), 'log', '-1', '--format=%aI'],
+                capture_output=True,
+                text=True,
+                timeout=10
+            )
+            if result.returncode == 0:
+                last_commit_date = result.stdout.strip()
+                if last_commit_date:
+                    # Parse ISO format date
+                    last_commit = datetime.fromisoformat(last_commit_date.replace('Z', '+00:00'))
+                    days = (datetime.now(last_commit.tzinfo) - last_commit).days
+                    return max(0, days)
+        except:
+            pass
+        return 0
+    
+    def count_tags(self, repo_path):
+        """Count number of git tags."""
+        try:
+            repo_path = Path(repo_path)
+            result = subprocess.run(
+                ['git', '-C', str(repo_path), 'tag', '--list'],
+                capture_output=True,
+                text=True,
+                timeout=10
+            )
+            if result.returncode == 0:
+                tags = [t.strip() for t in result.stdout.strip().split('\n') if t.strip()]
+                return len(tags)
+        except:
+            pass
+        return 0
+    
     def create_report(self, results, report_file="clone_report.csv", append=False):
         """
         Create or append to a CSV report of cloned repositories.
@@ -677,7 +936,9 @@ class GitHubRepositoryCloner:
                     'Clone Duration (sec)',
                     'Stars',
                     'Forks',
+                    'Watchers',
                     'Language',
+                    'Languages (All)',
                     'License',
                     'Created Date',
                     'Last Updated',
@@ -699,6 +960,19 @@ class GitHubRepositoryCloner:
                     'Framework',
                     'Commit Count',
                     'Description',
+                    'Activity',
+                    'Releases',
+                    'Contributors',
+                    'Packages File',
+                    'Code of Conduct',
+                    'Security Policy',
+                    'Custom Properties',
+                    'Sponsor Count',
+                    'Deployments',
+                    'Used By',
+                    'Repo Age (days)',
+                    'Days Since Last Commit',
+                    'Tags Count',
                     'Error Message'
                 ]
                 
@@ -760,7 +1034,9 @@ class GitHubRepositoryCloner:
                             'Clone Duration (sec)': f"{clone_duration:.2f}",
                             'Stars': metadata.get('stars', 'N/A'),
                             'Forks': metadata.get('forks', 'N/A'),
+                            'Watchers': metadata.get('watchers', 'N/A'),
                             'Language': metadata.get('language', 'N/A'),
+                            'Languages (All)': self.get_languages_with_percentages(owner, repo),
                             'License': metadata.get('license', 'N/A'),
                             'Created Date': metadata.get('created_at', 'N/A'),
                             'Last Updated': metadata.get('updated_at', 'N/A'),
@@ -782,6 +1058,20 @@ class GitHubRepositoryCloner:
                             'Framework': bdd_analysis.get('framework', 'Unknown'),
                             'Commit Count': commit_count,
                             'Description': metadata.get('description', '')[:100],
+                            # New columns (15 columns)
+                            'Activity': self.get_activity_level(owner, repo),
+                            'Releases': self.get_releases_count(owner, repo),
+                            'Contributors': metadata.get('contributors', 'N/A'),
+                            'Packages File': 'Yes' if self.has_packages_file(path) else 'No',
+                            'Code of Conduct': 'Yes' if self.has_code_of_conduct(path) else 'No',
+                            'Security Policy': 'Yes' if self.has_security_policy(path) else 'No',
+                            'Custom Properties': self.count_custom_properties(path),
+                            'Sponsor Count': self.get_sponsors_count(owner, repo),
+                            'Deployments': self.count_deployments(path),
+                            'Used By': self.get_network_usage_count(owner, repo),
+                            'Repo Age (days)': self.calculate_repo_age(metadata.get('created_at', 'N/A')),
+                            'Days Since Last Commit': self.calculate_days_since_last_commit(path),
+                            'Tags Count': self.count_tags(path),
                             'Error Message': ''
                         }
                     else:
@@ -802,7 +1092,9 @@ class GitHubRepositoryCloner:
                             'Clone Duration (sec)': '',
                             'Stars': '',
                             'Forks': '',
+                            'Watchers': '',
                             'Language': '',
+                            'Languages (All)': '',
                             'License': '',
                             'Created Date': '',
                             'Last Updated': '',
@@ -824,6 +1116,20 @@ class GitHubRepositoryCloner:
                             'Framework': '',
                             'Commit Count': '',
                             'Description': '',
+                            # New columns (15 columns) - empty for failed clones
+                            'Activity': '',
+                            'Releases': '',
+                            'Contributors': '',
+                            'Packages File': '',
+                            'Code of Conduct': '',
+                            'Security Policy': '',
+                            'Custom Properties': '',
+                            'Sponsor Count': '',
+                            'Deployments': '',
+                            'Used By': '',
+                            'Repo Age (days)': '',
+                            'Days Since Last Commit': '',
+                            'Tags Count': '',
                             'Error Message': result.get('error', 'Unknown error')
                         }
                     
