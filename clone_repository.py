@@ -353,15 +353,15 @@ class GitHubRepositoryCloner:
                         update_counter = current
                     time.sleep(0.1)  # Check every 100ms to avoid excessive updates
                 
-                # Complete the progress bar
-                if update_counter < 90:
-                    pbar.update(90 - update_counter)
+                # Complete the progress bar - ensure we reach 100% exactly
+                remaining = 100 - pbar.n
+                if remaining > 0:
+                    pbar.update(remaining)  # Bring to exactly 100%
                 
                 # Check result
                 returncode = process.returncode
                 
                 if returncode == 0:
-                    pbar.update(10)  # Final 10%
                     
                     # Fetch tags for accurate tag count
                     try:
@@ -735,13 +735,30 @@ class GitHubRepositoryCloner:
         return 'Unknown'
     
     def get_network_usage_count(self, owner, repo):
-        """Fetch 'used by' count (dependents)."""
+        """
+        Get 'used by' metric (limitations documented).
+        
+        ⚠️  IMPORTANT LIMITATION:
+        GitHub's true 'used by' metric (dependents showing ~3,700 on website)
+        is NOT available via any public REST API. This value comes from GitHub's
+        private Dependency Graph engine which analyzes dependency files across
+        millions of repositories.
+        
+        Currently returns: subscribers_count (people watching for updates)
+        Website shows:ependents_count (from private API, not accessible)
+        
+        See: METRICS_INVESTIGATION_FINAL.md for full analysis
+        
+        Returns:
+            int: Subscribers count (watchers) - not true 'used by'
+        """
         try:
-            url = f"{self.github_api}/repos/{owner}/{repo}/network/dependents"
+            url = f"{self.github_api}/repos/{owner}/{repo}"
             response = requests.get(url, headers=self._headers, timeout=10)
             if response.status_code == 200:
-                # GitHub doesn't provide exact count via API, return 0 as fallback
-                return 0
+                repo_data = response.json()
+                # Note: This is subscribers, not true dependents (unavailable)
+                return repo_data.get('subscribers_count', 0) or 0
         except:
             pass
         return 0
@@ -820,7 +837,86 @@ class GitHubRepositoryCloner:
             pass
         return count
     
-    def count_deployments(self, repo_path):
+    def count_branches(self, owner, repo):
+        """Count total branches in repository."""
+        try:
+            url = f"{self.github_api}/repos/{owner}/{repo}/branches"
+            response = requests.get(url, headers=self._headers, timeout=10, params={'per_page': 1})
+            if response.status_code == 200:
+                link_header = response.headers.get('Link', '')
+                if 'last' in link_header:
+                    import re
+                    match = re.search(r'page=(\d+)>; rel="last"', link_header)
+                    if match:
+                        return int(match.group(1))
+                # If no pagination, at least 1 branch
+                return 1
+        except:
+            pass
+        return 0
+    
+    def count_pull_requests(self, owner, repo):
+        """
+        Count open pull requests.
+        
+        Changed from state='all' to state='open' to return more meaningful counts
+        that match typical user expectations (open/active PRs, not total history).
+        """
+        try:
+            url = f"{self.github_api}/repos/{owner}/{repo}/pulls"
+            # Use state='open' for open PRs only (more meaningful metric)
+            response = requests.get(url, headers=self._headers, timeout=10, params={'state': 'open', 'per_page': 1})
+            if response.status_code == 200:
+                link_header = response.headers.get('Link', '')
+                if 'last' in link_header:
+                    import re
+                    match = re.search(r'page=(\d+)>; rel="last"', link_header)
+                    if match:
+                        return int(match.group(1))
+                # If no pagination, could be 0 or 1
+                return len(response.json()) if isinstance(response.json(), list) else 0
+        except:
+            pass
+        return 0
+    
+    def count_issues(self, owner, repo):
+        """
+        Count open issues (EXCLUDING pull requests).
+        
+        Uses GitHub Search API with is:issue is:open filter for accurate count.
+        Changed from state='all' to is:open to return meaningful count of active issues.
+        
+        Note: GitHub /issues endpoint returns BOTH issues AND PRs mixed together,
+        which is why we use Search API with is:issue filter for purity.
+        """
+        try:
+            # Use Search API for accurate open issue count (excludes PRs)
+            url = "https://api.github.com/search/issues"
+            query = f"repo:{owner}/{repo} is:issue is:open"
+            params = {'q': query, 'per_page': 1}
+            
+            response = requests.get(url, headers=self._headers, timeout=10, params=params)
+            
+            if response.status_code == 200:
+                data = response.json()
+                # The search API returns 'total_count' directly
+                total_count = data.get('total_count', 0)
+                return total_count
+            else:
+                # Fallback to pagination method if search fails
+                url = f"{self.github_api}/repos/{owner}/{repo}/issues"
+                response = requests.get(url, headers=self._headers, timeout=10, params={'state': 'open', 'per_page': 1})
+                if response.status_code == 200:
+                    link_header = response.headers.get('Link', '')
+                    if 'last' in link_header:
+                        import re
+                        match = re.search(r'page=(\d+)>; rel="last"', link_header)
+                        if match:
+                            return int(match.group(1))
+                    return len(response.json()) if isinstance(response.json(), list) else 0
+        except:
+            pass
+        return 0
         """Count deployment/CI-CD configuration files and workflow files."""
         ci_files = [
             'Jenkinsfile',
@@ -881,6 +977,34 @@ class GitHubRepositoryCloner:
         except:
             pass
         return 0
+    
+    def count_deployments(self, repo_path):
+        """Count deployment-related configuration files."""
+        deployment_files = [
+            'Dockerfile',
+            'docker-compose.yml',
+            'docker-compose.yaml',
+            'kubernetes.yaml',
+            'k8s.yaml',
+            '.github/workflows',
+            'Jenkinsfile',
+            '.gitlab-ci.yml',
+            'cloudbuild.yaml',
+            '.circleci',
+            'appveyor.yml',
+            'azure-pipelines.yml',
+            'terraform'
+        ]
+        count = 0
+        try:
+            repo_path = Path(repo_path)
+            for item in deployment_files:
+                path = repo_path / item
+                if path.exists():
+                    count += 1
+        except:
+            pass
+        return count
     
     def count_tags(self, repo_path):
         """Count number of git tags."""
@@ -973,6 +1097,9 @@ class GitHubRepositoryCloner:
                     'Sponsor Count',
                     'Deployments',
                     'Used By',
+                    'Branches',
+                    'Pull Requests',
+                    'Issues',
                     'Repo Age (days)',
                     'Days Since Last Commit',
                     'Tags Count',
@@ -1072,10 +1199,13 @@ class GitHubRepositoryCloner:
                             'Sponsor Count': self.get_sponsors_count(owner, repo),
                             'Deployments': self.count_deployments(path),
                             'Used By': self.get_network_usage_count(owner, repo),
+                            'Branches': self.count_branches(owner, repo),
+                            'Pull Requests': self.count_pull_requests(owner, repo),
+                            'Issues': self.count_issues(owner, repo),
                             'Repo Age (days)': self.calculate_repo_age(metadata.get('created_at', 'N/A')),
                             'Days Since Last Commit': self.calculate_days_since_last_commit(path),
                             'Tags Count': self.count_tags(path),
-                            'Error Message': ''
+                            'Error Message': 0
                         }
                     else:
                         # Failed clone
@@ -1130,6 +1260,9 @@ class GitHubRepositoryCloner:
                             'Sponsor Count': '',
                             'Deployments': '',
                             'Used By': '',
+                            'Branches': '',
+                            'Pull Requests': '',
+                            'Issues': '',
                             'Repo Age (days)': '',
                             'Days Since Last Commit': '',
                             'Tags Count': '',

@@ -28,10 +28,11 @@ A robust Python script to clone GitHub repositories with comprehensive validatio
 - Extracts branch from URL if specified (e.g., `github.com/owner/repo/tree/branch`)
 
 ✅ **CSV Reporting & Append Mode**
-- Generates comprehensive CSV reports with 35 data columns
+- Generates comprehensive CSV reports with 53 data columns
 - Automatic append mode: continuous data collection to single file
 - Smart file handling: creates new file on first run, appends on subsequent runs
 - Track repository metadata, BDD framework usage, and analysis metrics
+- ⚠️ Note: 'Used By' metric returns subscribers count (GitHub API limitation - true dependents metric is not publicly accessible)
 
 ✅ **Progress Tracking**
 - Real-time progress indicators for all operations
