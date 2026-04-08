@@ -1,0 +1,3872 @@
+[
+  {
+    "name": "Duduosun/Cucumber-Selenium-JUnit-Test-Framework",
+    "github_url": "https://github.com/Duduosun/Cucumber-Selenium-JUnit-Test-Framework",
+    "validated_at": "2026-04-07T11:03:04Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "Finanteq/cucumber-kotlin-intellij-plugin",
+    "github_url": "https://github.com/Finanteq/cucumber-kotlin-intellij-plugin",
+    "validated_at": "2026-04-07T11:04:34Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "HeroSizy/cucumberstudio-mcp",
+    "github_url": "https://github.com/HeroSizy/cucumberstudio-mcp",
+    "validated_at": "2026-04-07T11:04:55Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "Oldcucumber/Apex_TTK-HIT_Curve",
+    "github_url": "https://github.com/Oldcucumber/Apex_TTK-HIT_Curve",
+    "validated_at": "2026-04-07T11:04:49Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "Originate/cucumber-testrail",
+    "github_url": "https://github.com/Originate/cucumber-testrail",
+    "validated_at": "2026-04-07T11:03:46Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "5",
+    "feature_info": "5 .feature files found"
+  },
+  {
+    "name": "PiotrFLEURY/pickled_cucumber",
+    "github_url": "https://github.com/PiotrFLEURY/pickled_cucumber",
+    "validated_at": "2026-04-07T11:04:47Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "14",
+    "feature_info": "14 .feature files found"
+  },
+  {
+    "name": "PrinceSoni83/playwright-cucumber-js-e2e-boilerplate",
+    "github_url": "https://github.com/PrinceSoni83/playwright-cucumber-js-e2e-boilerplate",
+    "validated_at": "2026-04-07T11:03:17Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "QaBound/spring-cucumber-test-framework",
+    "github_url": "https://github.com/QaBound/spring-cucumber-test-framework",
+    "validated_at": "2026-04-07T11:03:09Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "ThoSe1990/cwt-cucumber",
+    "github_url": "https://github.com/ThoSe1990/cwt-cucumber",
+    "validated_at": "2026-04-07T11:04:09Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "16",
+    "feature_info": "16 .feature files found"
+  },
+  {
+    "name": "VinayKumarBM/API-Cucumber",
+    "github_url": "https://github.com/VinayKumarBM/API-Cucumber",
+    "validated_at": "2026-04-07T11:03:02Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "4",
+    "feature_info": "4 .feature files found"
+  },
+  {
+    "name": "a11n/android-cucumber-espresso",
+    "github_url": "https://github.com/a11n/android-cucumber-espresso",
+    "validated_at": "2026-04-07T10:54:12Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "aberonni/cucumber-editor",
+    "github_url": "https://github.com/aberonni/cucumber-editor",
+    "validated_at": "2026-04-07T10:55:12Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "acmcarther/cucumber",
+    "github_url": "https://github.com/acmcarther/cucumber",
+    "validated_at": "2026-04-07T11:01:41Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "13",
+    "feature_info": "13 .feature files found"
+  },
+  {
+    "name": "adeynes/cucumber",
+    "github_url": "https://github.com/adeynes/cucumber",
+    "validated_at": "2026-04-07T10:58:15Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "agiboo/drupal-cucumber",
+    "github_url": "https://github.com/agiboo/drupal-cucumber",
+    "validated_at": "2026-04-07T10:58:58Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "ahasall/angular-cucumber-demo",
+    "github_url": "https://github.com/ahasall/angular-cucumber-demo",
+    "validated_at": "2026-04-07T10:55:24Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "ahmed-ali/cucumberish",
+    "github_url": "https://github.com/ahmed-ali/cucumberish",
+    "validated_at": "2026-04-07T10:55:04Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "11",
+    "feature_info": "11 .feature files found"
+  },
+  {
+    "name": "akshayp7/playwright-java-cucumber",
+    "github_url": "https://github.com/akshayp7/playwright-java-cucumber",
+    "validated_at": "2026-04-07T11:02:41Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "6",
+    "feature_info": "6 .feature files found"
+  },
+  {
+    "name": "alexej-strelzow/testcafe-cucumber-typescript",
+    "github_url": "https://github.com/alexej-strelzow/testcafe-cucumber-typescript",
+    "validated_at": "2026-04-07T10:55:45Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "alexkrechik/vscucumberautocomplete",
+    "github_url": "https://github.com/alexkrechik/vscucumberautocomplete",
+    "validated_at": "2026-04-07T10:55:30Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "9",
+    "feature_info": "9 .feature files found"
+  },
+  {
+    "name": "alextiley/wdio-cucumber-json-reporter",
+    "github_url": "https://github.com/alextiley/wdio-cucumber-json-reporter",
+    "validated_at": "2026-04-07T10:56:41Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "alexvictoor/pitest-cucumber-plugin",
+    "github_url": "https://github.com/alexvictoor/pitest-cucumber-plugin",
+    "validated_at": "2026-04-07T10:53:49Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "alienfast/cucumber_statistics",
+    "github_url": "https://github.com/alienfast/cucumber_statistics",
+    "validated_at": "2026-04-07T10:59:44Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "alisterscott/watirmeloncucumber",
+    "github_url": "https://github.com/alisterscott/watirmeloncucumber",
+    "validated_at": "2026-04-07T11:00:00Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "allure-examples/cucumberjvm-junit4-maven",
+    "github_url": "https://github.com/allure-examples/cucumberjvm-junit4-maven",
+    "validated_at": "2026-04-07T11:04:26Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "allure-framework/allure-cucumberjs",
+    "github_url": "https://github.com/allure-framework/allure-cucumberjs",
+    "validated_at": "2026-04-07T10:56:55Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "11",
+    "feature_info": "11 .feature files found"
+  },
+  {
+    "name": "aluedeke/cucumber-jvm-example",
+    "github_url": "https://github.com/aluedeke/cucumber-jvm-example",
+    "validated_at": "2026-04-07T10:53:09Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "amiceli/vitest-cucumber",
+    "github_url": "https://github.com/amiceli/vitest-cucumber",
+    "validated_at": "2026-04-07T11:03:15Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "10",
+    "feature_info": "10 .feature files found"
+  },
+  {
+    "name": "amiya-pattnaik/selenium-cucumber-java",
+    "github_url": "https://github.com/amiya-pattnaik/selenium-cucumber-java",
+    "validated_at": "2026-04-07T11:01:05Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "amiya-pattnaik/webdriverio-with-cucumberbdd",
+    "github_url": "https://github.com/amiya-pattnaik/webdriverio-with-cucumberbdd",
+    "validated_at": "2026-04-07T10:57:25Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "amp4045/cucumberbeans",
+    "github_url": "https://github.com/amp4045/cucumberbeans",
+    "validated_at": "2026-04-07T10:53:37Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "andrewkeig/protractor-cucumber",
+    "github_url": "https://github.com/andrewkeig/protractor-cucumber",
+    "validated_at": "2026-04-07T10:56:21Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "andrewkeig/wdio-cucumber-reporter",
+    "github_url": "https://github.com/andrewkeig/wdio-cucumber-reporter",
+    "validated_at": "2026-04-07T10:56:20Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "andylpk247/cucumber-jvm-java8-example",
+    "github_url": "https://github.com/andylpk247/cucumber-jvm-java8-example",
+    "validated_at": "2026-04-07T10:54:20Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "andyw8/cucumber_scaffold",
+    "github_url": "https://github.com/andyw8/cucumber_scaffold",
+    "validated_at": "2026-04-07T10:58:35Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "anephenix/cucumber-and-puppeteer",
+    "github_url": "https://github.com/anephenix/cucumber-and-puppeteer",
+    "validated_at": "2026-04-07T10:57:20Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "anhtester/automationframeworkcucumbertestng",
+    "github_url": "https://github.com/anhtester/automationframeworkcucumbertestng",
+    "validated_at": "2026-04-07T11:02:22Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "arnaud-dezandee/cucumber-mink",
+    "github_url": "https://github.com/arnaud-dezandee/cucumber-mink",
+    "validated_at": "2026-04-07T10:57:33Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "9",
+    "feature_info": "9 .feature files found"
+  },
+  {
+    "name": "ashenwgt/awesome-bdd-with-cucumber",
+    "github_url": "https://github.com/ashenwgt/awesome-bdd-with-cucumber",
+    "validated_at": "2026-04-07T10:54:21Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "aslakhellesoy/cucumber-rails-test",
+    "github_url": "https://github.com/aslakhellesoy/cucumber-rails-test",
+    "validated_at": "2026-04-07T10:58:25Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "6",
+    "feature_info": "6 .feature files found"
+  },
+  {
+    "name": "aslakhellesoy/cucumber_site",
+    "github_url": "https://github.com/aslakhellesoy/cucumber_site",
+    "validated_at": "2026-04-07T10:55:54Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "atalanta/cucumber-chef",
+    "github_url": "https://github.com/atalanta/cucumber-chef",
+    "validated_at": "2026-04-07T10:59:18Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "auxesis/cucumber-nagios",
+    "github_url": "https://github.com/auxesis/cucumber-nagios",
+    "validated_at": "2026-04-07T10:59:58Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "4",
+    "feature_info": "4 .feature files found"
+  },
+  {
+    "name": "auxoncorp/clj-cucumber",
+    "github_url": "https://github.com/auxoncorp/clj-cucumber",
+    "validated_at": "2026-04-07T11:04:00Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "4",
+    "feature_info": "4 .feature files found"
+  },
+  {
+    "name": "aws-samples/aws-device-farm-appium-cucumber-tests-for-sample-app",
+    "github_url": "https://github.com/aws-samples/aws-device-farm-appium-cucumber-tests-for-sample-app",
+    "validated_at": "2026-04-07T10:54:43Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "b-yond-infinite-network/jest-cucumber-fusion",
+    "github_url": "https://github.com/b-yond-infinite-network/jest-cucumber-fusion",
+    "validated_at": "2026-04-07T11:01:03Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "7",
+    "feature_info": "7 .feature files found"
+  },
+  {
+    "name": "badeball/cypress-cucumber-preprocessor",
+    "github_url": "https://github.com/badeball/cypress-cucumber-preprocessor",
+    "validated_at": "2026-04-07T11:01:53Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "91",
+    "feature_info": "91 .feature files found"
+  },
+  {
+    "name": "badoo/parallel_cucumber",
+    "github_url": "https://github.com/badoo/parallel_cucumber",
+    "validated_at": "2026-04-07T11:00:18Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "basti1302/cucumber-js-rest-api",
+    "github_url": "https://github.com/basti1302/cucumber-js-rest-api",
+    "validated_at": "2026-04-07T10:56:03Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "4",
+    "feature_info": "4 .feature files found"
+  },
+  {
+    "name": "bbc/cucumber-slicer",
+    "github_url": "https://github.com/bbc/cucumber-slicer",
+    "validated_at": "2026-04-07T11:03:13Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "behalf-oss/behave2cucumber",
+    "github_url": "https://github.com/behalf-oss/behave2cucumber",
+    "validated_at": "2026-04-07T10:54:54Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "bencompton/jest-cucumber",
+    "github_url": "https://github.com/bencompton/jest-cucumber",
+    "validated_at": "2026-04-07T10:55:28Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "43",
+    "feature_info": "43 .feature files found"
+  },
+  {
+    "name": "benlangfeld/cucumber-voip",
+    "github_url": "https://github.com/benlangfeld/cucumber-voip",
+    "validated_at": "2026-04-07T10:59:07Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "bernd/cucumber-sinatra",
+    "github_url": "https://github.com/bernd/cucumber-sinatra",
+    "validated_at": "2026-04-07T10:59:14Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "blakebr0/cucumber",
+    "github_url": "https://github.com/blakebr0/cucumber",
+    "validated_at": "2026-04-07T11:01:55Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "bmabey/cucumber-tmbundle",
+    "github_url": "https://github.com/bmabey/cucumber-tmbundle",
+    "validated_at": "2026-04-07T10:58:51Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "4",
+    "feature_info": "4 .feature files found"
+  },
+  {
+    "name": "brainhubeu/cucumber-steps",
+    "github_url": "https://github.com/brainhubeu/cucumber-steps",
+    "validated_at": "2026-04-07T10:57:54Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "browserstack/cucumber-js-browserstack",
+    "github_url": "https://github.com/browserstack/cucumber-js-browserstack",
+    "validated_at": "2026-04-07T10:57:21Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "burtlo/yard-cucumber",
+    "github_url": "https://github.com/burtlo/yard-cucumber",
+    "validated_at": "2026-04-07T11:00:09Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "9",
+    "feature_info": "9 .feature files found"
+  },
+  {
+    "name": "bustardcelly/cucumberjs-browser",
+    "github_url": "https://github.com/bustardcelly/cucumberjs-browser",
+    "validated_at": "2026-04-07T10:56:12Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "6",
+    "feature_info": "6 .feature files found"
+  },
+  {
+    "name": "bustardcelly/cucumberjs-examples",
+    "github_url": "https://github.com/bustardcelly/cucumberjs-examples",
+    "validated_at": "2026-04-07T10:56:01Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "cayblood/cucumber-webrat-mechanize-example",
+    "github_url": "https://github.com/cayblood/cucumber-webrat-mechanize-example",
+    "validated_at": "2026-04-07T10:58:37Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "cerner/cucumber-forge-desktop",
+    "github_url": "https://github.com/cerner/cucumber-forge-desktop",
+    "validated_at": "2026-04-07T10:57:49Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "chaslemley/cucumber_sikuli",
+    "github_url": "https://github.com/chaslemley/cucumber_sikuli",
+    "validated_at": "2026-04-07T10:58:57Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "cmccarthyirl/spring-cucumber-testng-parallel-test-harness",
+    "github_url": "https://github.com/cmccarthyirl/spring-cucumber-testng-parallel-test-harness",
+    "validated_at": "2026-04-07T11:02:14Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "4",
+    "feature_info": "4 .feature files found"
+  },
+  {
+    "name": "codemateltd/android-cucumber-bdd-sample",
+    "github_url": "https://github.com/codemateltd/android-cucumber-bdd-sample",
+    "validated_at": "2026-04-07T10:54:18Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "comsysto/testcafecucumberdemo",
+    "github_url": "https://github.com/comsysto/testcafecucumberdemo",
+    "validated_at": "2026-04-07T10:57:02Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "copeautomation/wdio-cucumber-e2e-test",
+    "github_url": "https://github.com/copeautomation/wdio-cucumber-e2e-test",
+    "validated_at": "2026-04-07T11:02:59Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "5",
+    "feature_info": "5 .feature files found"
+  },
+  {
+    "name": "cronn/cucumber-junit5-example",
+    "github_url": "https://github.com/cronn/cucumber-junit5-example",
+    "validated_at": "2026-04-07T11:01:11Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "cucumber-attic/bool",
+    "github_url": "https://github.com/cucumber-attic/bool",
+    "validated_at": "2026-04-07T10:54:47Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber-attic/cucumber-html",
+    "github_url": "https://github.com/cucumber-attic/cucumber-html",
+    "validated_at": "2026-04-07T10:56:48Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber-attic/cucumber-jvm-clojure",
+    "github_url": "https://github.com/cucumber-attic/cucumber-jvm-clojure",
+    "validated_at": "2026-04-07T11:03:58Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "cucumber-attic/cucumber-rails-training-wheels",
+    "github_url": "https://github.com/cucumber-attic/cucumber-rails-training-wheels",
+    "validated_at": "2026-04-07T10:59:11Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "cucumber-attic/cucumber-recipes-book-code",
+    "github_url": "https://github.com/cucumber-attic/cucumber-recipes-book-code",
+    "validated_at": "2026-04-07T10:59:13Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "54",
+    "feature_info": "54 .feature files found"
+  },
+  {
+    "name": "cucumber-attic/cucumber-tck",
+    "github_url": "https://github.com/cucumber-attic/cucumber-tck",
+    "validated_at": "2026-04-07T10:59:35Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "22",
+    "feature_info": "22 .feature files found"
+  },
+  {
+    "name": "cucumber-attic/cucumber.github.com",
+    "github_url": "https://github.com/cucumber-attic/cucumber.github.com",
+    "validated_at": "2026-04-07T10:56:08Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber-attic/cuke4duke",
+    "github_url": "https://github.com/cucumber-attic/cuke4duke",
+    "validated_at": "2026-04-07T10:52:59Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "28",
+    "feature_info": "28 .feature files found"
+  },
+  {
+    "name": "cucumber-attic/gherkin-editor",
+    "github_url": "https://github.com/cucumber-attic/gherkin-editor",
+    "validated_at": "2026-04-07T10:55:50Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber-attic/gherkin-syntax-highlighters",
+    "github_url": "https://github.com/cucumber-attic/gherkin-syntax-highlighters",
+    "validated_at": "2026-04-07T10:55:56Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber-attic/gherkin2",
+    "github_url": "https://github.com/cucumber-attic/gherkin2",
+    "validated_at": "2026-04-07T10:53:04Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "36",
+    "feature_info": "36 .feature files found"
+  },
+  {
+    "name": "cucumber-attic/microcuke",
+    "github_url": "https://github.com/cucumber-attic/microcuke",
+    "validated_at": "2026-04-07T10:56:34Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "cucumber-ltd/relish-gem",
+    "github_url": "https://github.com/cucumber-ltd/relish-gem",
+    "validated_at": "2026-04-07T11:00:13Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "cucumber-ltd/share-primus",
+    "github_url": "https://github.com/cucumber-ltd/share-primus",
+    "validated_at": "2026-04-07T10:56:06Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber-pickle/BlumCum",
+    "github_url": "https://github.com/cucumber-pickle/BlumCum",
+    "validated_at": "2026-04-07T11:04:36Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber-pickle/DuckChainCucu",
+    "github_url": "https://github.com/cucumber-pickle/DuckChainCucu",
+    "validated_at": "2026-04-07T11:04:32Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber-pickle/tomarketCum",
+    "github_url": "https://github.com/cucumber-pickle/tomarketCum",
+    "validated_at": "2026-04-07T11:04:30Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber-rs/cucumber",
+    "github_url": "https://github.com/cucumber-rs/cucumber",
+    "validated_at": "2026-04-07T11:01:45Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "68",
+    "feature_info": "68 .feature files found"
+  },
+  {
+    "name": "cucumber-rs/cucumber-expressions",
+    "github_url": "https://github.com/cucumber-rs/cucumber-expressions",
+    "validated_at": "2026-04-07T11:04:38Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber-rs/gherkin",
+    "github_url": "https://github.com/cucumber-rs/gherkin",
+    "validated_at": "2026-04-07T11:01:43Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "52",
+    "feature_info": "52 .feature files found"
+  },
+  {
+    "name": "cucumber-school/bdd-with-cucumber",
+    "github_url": "https://github.com/cucumber-school/bdd-with-cucumber",
+    "validated_at": "2026-04-07T11:00:46Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "538",
+    "feature_info": "538 .feature files found"
+  },
+  {
+    "name": "cucumber-sp/yandex-music-linux",
+    "github_url": "https://github.com/cucumber-sp/yandex-music-linux",
+    "validated_at": "2026-04-07T11:03:06Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber/aruba",
+    "github_url": "https://github.com/cucumber/aruba",
+    "validated_at": "2026-04-07T11:00:44Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "103",
+    "feature_info": "103 .feature files found"
+  },
+  {
+    "name": "cucumber/blockly",
+    "github_url": "https://github.com/cucumber/blockly",
+    "validated_at": "2026-04-07T11:02:09Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber/ci-environment",
+    "github_url": "https://github.com/cucumber/ci-environment",
+    "validated_at": "2026-04-07T11:04:04Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber/common",
+    "github_url": "https://github.com/cucumber/common",
+    "validated_at": "2026-04-07T11:00:56Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber/cucumber",
+    "github_url": "https://github.com/cucumber/cucumber",
+    "validated_at": "2026-04-07T10:54:02Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber/cucumber-android",
+    "github_url": "https://github.com/cucumber/cucumber-android",
+    "validated_at": "2026-04-07T11:00:59Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "9",
+    "feature_info": "9 .feature files found"
+  },
+  {
+    "name": "cucumber/cucumber-cpp",
+    "github_url": "https://github.com/cucumber/cucumber-cpp",
+    "validated_at": "2026-04-07T10:55:06Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "8",
+    "feature_info": "8 .feature files found"
+  },
+  {
+    "name": "cucumber/cucumber-eclipse",
+    "github_url": "https://github.com/cucumber/cucumber-eclipse",
+    "validated_at": "2026-04-07T10:53:26Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "8",
+    "feature_info": "8 .feature files found"
+  },
+  {
+    "name": "cucumber/cucumber-electron",
+    "github_url": "https://github.com/cucumber/cucumber-electron",
+    "validated_at": "2026-04-07T10:57:44Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "11",
+    "feature_info": "11 .feature files found"
+  },
+  {
+    "name": "cucumber/cucumber-expressions",
+    "github_url": "https://github.com/cucumber/cucumber-expressions",
+    "validated_at": "2026-04-07T11:01:17Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber/cucumber-java-skeleton",
+    "github_url": "https://github.com/cucumber/cucumber-java-skeleton",
+    "validated_at": "2026-04-07T10:53:42Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "cucumber/cucumber-js",
+    "github_url": "https://github.com/cucumber/cucumber-js",
+    "validated_at": "2026-04-07T10:55:46Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "76",
+    "feature_info": "76 .feature files found"
+  },
+  {
+    "name": "cucumber/cucumber-js-examples",
+    "github_url": "https://github.com/cucumber/cucumber-js-examples",
+    "validated_at": "2026-04-07T11:03:21Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "5",
+    "feature_info": "5 .feature files found"
+  },
+  {
+    "name": "cucumber/cucumber-js-pretty-formatter",
+    "github_url": "https://github.com/cucumber/cucumber-js-pretty-formatter",
+    "validated_at": "2026-04-07T11:02:46Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "16",
+    "feature_info": "16 .feature files found"
+  },
+  {
+    "name": "cucumber/cucumber-jvm",
+    "github_url": "https://github.com/cucumber/cucumber-jvm",
+    "validated_at": "2026-04-07T10:53:07Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "73",
+    "feature_info": "73 .feature files found"
+  },
+  {
+    "name": "cucumber/cucumber-jvm-groovy",
+    "github_url": "https://github.com/cucumber/cucumber-jvm-groovy",
+    "validated_at": "2026-04-07T10:54:27Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "4",
+    "feature_info": "4 .feature files found"
+  },
+  {
+    "name": "cucumber/cucumber-jvm-scala",
+    "github_url": "https://github.com/cucumber/cucumber-jvm-scala",
+    "validated_at": "2026-04-07T11:03:35Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "17",
+    "feature_info": "17 .feature files found"
+  },
+  {
+    "name": "cucumber/cucumber-jvm-starter-maven-java",
+    "github_url": "https://github.com/cucumber/cucumber-jvm-starter-maven-java",
+    "validated_at": "2026-04-07T11:04:59Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "cucumber/cucumber-lua",
+    "github_url": "https://github.com/cucumber/cucumber-lua",
+    "validated_at": "2026-04-07T11:03:19Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "cucumber/cucumber-node",
+    "github_url": "https://github.com/cucumber/cucumber-node",
+    "validated_at": "2026-04-07T11:04:51Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "cucumber/cucumber-rails",
+    "github_url": "https://github.com/cucumber/cucumber-rails",
+    "validated_at": "2026-04-07T11:00:52Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "13",
+    "feature_info": "13 .feature files found"
+  },
+  {
+    "name": "cucumber/cucumber-react",
+    "github_url": "https://github.com/cucumber/cucumber-react",
+    "validated_at": "2026-04-07T10:55:35Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber/cucumber-ruby",
+    "github_url": "https://github.com/cucumber/cucumber-ruby",
+    "validated_at": "2026-04-07T11:00:50Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "154",
+    "feature_info": "154 .feature files found"
+  },
+  {
+    "name": "cucumber/cucumber-ruby-core",
+    "github_url": "https://github.com/cucumber/cucumber-ruby-core",
+    "validated_at": "2026-04-07T11:00:37Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber/cucumber-tmbundle",
+    "github_url": "https://github.com/cucumber/cucumber-tmbundle",
+    "validated_at": "2026-04-07T11:00:10Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "4",
+    "feature_info": "4 .feature files found"
+  },
+  {
+    "name": "cucumber/cucumber.ml",
+    "github_url": "https://github.com/cucumber/cucumber.ml",
+    "validated_at": "2026-04-07T11:03:53Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "cucumber/gherkin",
+    "github_url": "https://github.com/cucumber/gherkin",
+    "validated_at": "2026-04-07T11:02:38Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "105",
+    "feature_info": "105 .feature files found"
+  },
+  {
+    "name": "cucumber/gherkin-c",
+    "github_url": "https://github.com/cucumber/gherkin-c",
+    "validated_at": "2026-04-07T11:02:16Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber/gherkin-dotnet",
+    "github_url": "https://github.com/cucumber/gherkin-dotnet",
+    "validated_at": "2026-04-07T10:54:49Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber/gherkin-go",
+    "github_url": "https://github.com/cucumber/gherkin-go",
+    "validated_at": "2026-04-07T11:00:41Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "cucumber/gherkin-java",
+    "github_url": "https://github.com/cucumber/gherkin-java",
+    "validated_at": "2026-04-07T10:53:59Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber/gherkin-javascript",
+    "github_url": "https://github.com/cucumber/gherkin-javascript",
+    "validated_at": "2026-04-07T10:55:40Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber/gherkin-python",
+    "github_url": "https://github.com/cucumber/gherkin-python",
+    "validated_at": "2026-04-07T10:55:08Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber/gherkin-utils",
+    "github_url": "https://github.com/cucumber/gherkin-utils",
+    "validated_at": "2026-04-07T11:04:08Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber/github-issue-stats",
+    "github_url": "https://github.com/cucumber/github-issue-stats",
+    "validated_at": "2026-04-07T11:00:15Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber/godog",
+    "github_url": "https://github.com/cucumber/godog",
+    "validated_at": "2026-04-07T11:00:39Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "36",
+    "feature_info": "36 .feature files found"
+  },
+  {
+    "name": "cucumber/html-formatter",
+    "github_url": "https://github.com/cucumber/html-formatter",
+    "validated_at": "2026-04-07T11:02:27Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber/json-formatter",
+    "github_url": "https://github.com/cucumber/json-formatter",
+    "validated_at": "2026-04-07T11:02:31Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber/language-server",
+    "github_url": "https://github.com/cucumber/language-server",
+    "validated_at": "2026-04-07T11:02:11Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "cucumber/language-service",
+    "github_url": "https://github.com/cucumber/language-service",
+    "validated_at": "2026-04-07T11:03:11Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber/messages",
+    "github_url": "https://github.com/cucumber/messages",
+    "validated_at": "2026-04-07T11:02:48Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber/microdata",
+    "github_url": "https://github.com/cucumber/microdata",
+    "validated_at": "2026-04-07T11:02:04Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber/monaco",
+    "github_url": "https://github.com/cucumber/monaco",
+    "validated_at": "2026-04-07T11:02:42Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber/react-components",
+    "github_url": "https://github.com/cucumber/react-components",
+    "validated_at": "2026-04-07T11:01:56Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber/screenplay.js",
+    "github_url": "https://github.com/cucumber/screenplay.js",
+    "validated_at": "2026-04-07T11:01:07Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber/tag-expressions",
+    "github_url": "https://github.com/cucumber/tag-expressions",
+    "validated_at": "2026-04-07T11:04:28Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumber/vscode",
+    "github_url": "https://github.com/cucumber/vscode",
+    "validated_at": "2026-04-07T11:02:05Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumberbolts/Chess",
+    "github_url": "https://github.com/cucumberbolts/Chess",
+    "validated_at": "2026-04-07T11:04:16Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumberian/gorzdrav_spb_checkbot",
+    "github_url": "https://github.com/cucumberian/gorzdrav_spb_checkbot",
+    "validated_at": "2026-04-07T11:04:46Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "cucumberswift/CucumberSwift",
+    "github_url": "https://github.com/cucumberswift/CucumberSwift",
+    "validated_at": "2026-04-07T11:04:42Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "42",
+    "feature_info": "42 .feature files found"
+  },
+  {
+    "name": "damianszczepanik/cucumber-reporting",
+    "github_url": "https://github.com/damianszczepanik/cucumber-reporting",
+    "validated_at": "2026-04-07T10:53:21Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "damianszczepanik/cucumber-reporting-jenkins",
+    "github_url": "https://github.com/damianszczepanik/cucumber-reporting-jenkins",
+    "validated_at": "2026-04-07T10:53:15Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "damianszczepanik/cucumber-sandwich",
+    "github_url": "https://github.com/damianszczepanik/cucumber-sandwich",
+    "validated_at": "2026-04-07T10:53:34Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "damianszczepanik/maven-cucumber-reporting",
+    "github_url": "https://github.com/damianszczepanik/maven-cucumber-reporting",
+    "validated_at": "2026-04-07T10:53:23Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "danielfrey/sublime-cucumber-step-finder",
+    "github_url": "https://github.com/danielfrey/sublime-cucumber-step-finder",
+    "validated_at": "2026-04-07T10:54:51Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "danklynn/grails-cucumber",
+    "github_url": "https://github.com/danklynn/grails-cucumber",
+    "validated_at": "2026-04-07T11:01:26Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "david/merb_cucumber",
+    "github_url": "https://github.com/david/merb_cucumber",
+    "validated_at": "2026-04-07T10:58:17Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "dchelimsky/cucumber",
+    "github_url": "https://github.com/dchelimsky/cucumber",
+    "validated_at": "2026-04-07T10:58:46Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "166",
+    "feature_info": "166 .feature files found"
+  },
+  {
+    "name": "dcypherthis/wdio-boilerplate-cucumber",
+    "github_url": "https://github.com/dcypherthis/wdio-boilerplate-cucumber",
+    "validated_at": "2026-04-07T10:56:25Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "dealerdotcom/jasmine-cucumber",
+    "github_url": "https://github.com/dealerdotcom/jasmine-cucumber",
+    "validated_at": "2026-04-07T10:56:18Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "deblockt/cucumber-report-annotations-action",
+    "github_url": "https://github.com/deblockt/cucumber-report-annotations-action",
+    "validated_at": "2026-04-07T11:02:24Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "dev9com/cucumber-java-selenium-example",
+    "github_url": "https://github.com/dev9com/cucumber-java-selenium-example",
+    "validated_at": "2026-04-07T10:53:40Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "diabolo/cucumber-tmbundle",
+    "github_url": "https://github.com/diabolo/cucumber-tmbundle",
+    "validated_at": "2026-04-07T10:58:53Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "4",
+    "feature_info": "4 .feature files found"
+  },
+  {
+    "name": "disneystudios/cucumber-slices-maven-plugin",
+    "github_url": "https://github.com/disneystudios/cucumber-slices-maven-plugin",
+    "validated_at": "2026-04-07T11:01:39Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "15",
+    "feature_info": "15 .feature files found"
+  },
+  {
+    "name": "distributedlife/cucumber_timing_presenter",
+    "github_url": "https://github.com/distributedlife/cucumber_timing_presenter",
+    "validated_at": "2026-04-07T10:59:25Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "dkowis/cucumber-jvm-groovy-example",
+    "github_url": "https://github.com/dkowis/cucumber-jvm-groovy-example",
+    "validated_at": "2026-04-07T11:01:30Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "donkeycode/angular-protractor-cucumber",
+    "github_url": "https://github.com/donkeycode/angular-protractor-cucumber",
+    "validated_at": "2026-04-07T10:56:23Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "drewda/cucumber-sublime-bundle",
+    "github_url": "https://github.com/drewda/cucumber-sublime-bundle",
+    "validated_at": "2026-04-07T10:54:56Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "drnic/cucumber-tmbundle",
+    "github_url": "https://github.com/drnic/cucumber-tmbundle",
+    "validated_at": "2026-04-07T10:58:29Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "4",
+    "feature_info": "4 .feature files found"
+  },
+  {
+    "name": "duointeractive/sea-cucumber",
+    "github_url": "https://github.com/duointeractive/sea-cucumber",
+    "validated_at": "2026-04-07T10:54:52Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "dxw/cucumber-wordpress",
+    "github_url": "https://github.com/dxw/cucumber-wordpress",
+    "validated_at": "2026-04-07T10:58:42Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "eaneto/gradle-kotlin-dsl-cucumber-configuration",
+    "github_url": "https://github.com/eaneto/gradle-kotlin-dsl-cucumber-configuration",
+    "validated_at": "2026-04-07T11:01:24Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "edda/cucumber-atom",
+    "github_url": "https://github.com/edda/cucumber-atom",
+    "validated_at": "2026-04-07T11:03:44Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "elinger/cucumber-spring-boot-tutorial",
+    "github_url": "https://github.com/elinger/cucumber-spring-boot-tutorial",
+    "validated_at": "2026-04-07T10:54:07Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "emmasuzuki/cucumberespressodemo",
+    "github_url": "https://github.com/emmasuzuki/cucumberespressodemo",
+    "validated_at": "2026-04-07T10:53:53Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "enkessler/cucumber_analytics",
+    "github_url": "https://github.com/enkessler/cucumber_analytics",
+    "validated_at": "2026-04-07T10:59:51Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "34",
+    "feature_info": "34 .feature files found"
+  },
+  {
+    "name": "estefafdez/selenium-cucumber",
+    "github_url": "https://github.com/estefafdez/selenium-cucumber",
+    "validated_at": "2026-04-07T11:01:09Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "euclidity/vscode-cucumber",
+    "github_url": "https://github.com/euclidity/vscode-cucumber",
+    "validated_at": "2026-04-07T11:01:15Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "eugene-sea/karma-cucumber-js",
+    "github_url": "https://github.com/eugene-sea/karma-cucumber-js",
+    "validated_at": "2026-04-07T10:55:19Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "evanjmg/appium-cucumber-demo",
+    "github_url": "https://github.com/evanjmg/appium-cucumber-demo",
+    "validated_at": "2026-04-07T10:56:51Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "excellentdrums/cucumber-jvm-spring-mvc-test-htmlunit-demo",
+    "github_url": "https://github.com/excellentdrums/cucumber-jvm-spring-mvc-test-htmlunit-demo",
+    "validated_at": "2026-04-07T10:53:44Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "exfio/cucumbersync",
+    "github_url": "https://github.com/exfio/cucumbersync",
+    "validated_at": "2026-04-07T10:54:14Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "extent-framework/extentreports-cucumber4-adapter",
+    "github_url": "https://github.com/extent-framework/extentreports-cucumber4-adapter",
+    "validated_at": "2026-04-07T10:54:25Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "frestyl/html5-geo-cucumber",
+    "github_url": "https://github.com/frestyl/html5-geo-cucumber",
+    "validated_at": "2026-04-07T10:58:48Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "gabrielcartelli/cypress-cucumber-structure",
+    "github_url": "https://github.com/gabrielcartelli/cypress-cucumber-structure",
+    "validated_at": "2026-04-07T10:57:39Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "garethr/vagrant-cucumber-host",
+    "github_url": "https://github.com/garethr/vagrant-cucumber-host",
+    "validated_at": "2026-04-07T10:59:27Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "gauravkarvir/cucumber_testng_java",
+    "github_url": "https://github.com/gauravkarvir/cucumber_testng_java",
+    "validated_at": "2026-04-07T10:55:49Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "6",
+    "feature_info": "6 .feature files found"
+  },
+  {
+    "name": "geb/geb-example-cucumber-jvm",
+    "github_url": "https://github.com/geb/geb-example-cucumber-jvm",
+    "validated_at": "2026-04-07T11:01:33Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "ghoshasish99/Playwright-Java-Cucumber",
+    "github_url": "https://github.com/ghoshasish99/Playwright-Java-Cucumber",
+    "validated_at": "2026-04-07T11:04:14Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "gkushang/cucumber-parallel",
+    "github_url": "https://github.com/gkushang/cucumber-parallel",
+    "validated_at": "2026-04-07T10:57:18Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "gradle/cucumber-companion",
+    "github_url": "https://github.com/gradle/cucumber-companion",
+    "validated_at": "2026-04-07T11:03:07Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "grasshopper7/extentreports-cucumber6-adapter",
+    "github_url": "https://github.com/grasshopper7/extentreports-cucumber6-adapter",
+    "validated_at": "2026-04-07T11:01:13Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "5",
+    "feature_info": "5 .feature files found"
+  },
+  {
+    "name": "grasshopper7/extentreports-cucumber7-adapter",
+    "github_url": "https://github.com/grasshopper7/extentreports-cucumber7-adapter",
+    "validated_at": "2026-04-07T11:02:50Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "graze/cucumber-rest-bdd",
+    "github_url": "https://github.com/graze/cucumber-rest-bdd",
+    "validated_at": "2026-04-07T10:59:48Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "9",
+    "feature_info": "9 .feature files found"
+  },
+  {
+    "name": "gricsi/cross-platform-appium-cucumber-test-example",
+    "github_url": "https://github.com/gricsi/cross-platform-appium-cucumber-test-example",
+    "validated_at": "2026-04-07T10:59:41Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "guard/guard-cucumber",
+    "github_url": "https://github.com/guard/guard-cucumber",
+    "validated_at": "2026-04-07T11:00:04Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "hackhat/cucumberry",
+    "github_url": "https://github.com/hackhat/cucumberry",
+    "validated_at": "2026-04-07T10:56:14Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "hanzelkaraagac/Mini_Bootcamp_Cucumber",
+    "github_url": "https://github.com/hanzelkaraagac/Mini_Bootcamp_Cucumber",
+    "validated_at": "2026-04-07T11:02:52Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "10",
+    "feature_info": "10 .feature files found"
+  },
+  {
+    "name": "haroon-sheikh/cucumber-appium-ruby-example",
+    "github_url": "https://github.com/haroon-sheikh/cucumber-appium-ruby-example",
+    "validated_at": "2026-04-07T10:59:46Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "hauner/grails-cucumber",
+    "github_url": "https://github.com/hauner/grails-cucumber",
+    "validated_at": "2026-04-07T11:01:28Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "13",
+    "feature_info": "13 .feature files found"
+  },
+  {
+    "name": "hdorgeval/cucumber6-ts-starter",
+    "github_url": "https://github.com/hdorgeval/cucumber6-ts-starter",
+    "validated_at": "2026-04-07T10:55:43Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "hdorgeval/cucumber7-ts-starter",
+    "github_url": "https://github.com/hdorgeval/cucumber7-ts-starter",
+    "validated_at": "2026-04-07T11:01:19Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "hdorgeval/testcafe-reporter-cucumber-json",
+    "github_url": "https://github.com/hdorgeval/testcafe-reporter-cucumber-json",
+    "validated_at": "2026-04-07T10:55:23Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "hedgehog/cucumber-nagios",
+    "github_url": "https://github.com/hedgehog/cucumber-nagios",
+    "validated_at": "2026-04-07T10:58:49Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "8",
+    "feature_info": "8 .feature files found"
+  },
+  {
+    "name": "helen-dikareva/testcafe-cucumber-demo",
+    "github_url": "https://github.com/helen-dikareva/testcafe-cucumber-demo",
+    "validated_at": "2026-04-07T10:56:44Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "hemanshuchauhan/restassured-cucumber-framework",
+    "github_url": "https://github.com/hemanshuchauhan/restassured-cucumber-framework",
+    "validated_at": "2026-04-07T11:02:35Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "6",
+    "feature_info": "6 .feature files found"
+  },
+  {
+    "name": "heybran/cucumber-components",
+    "github_url": "https://github.com/heybran/cucumber-components",
+    "validated_at": "2026-04-07T11:04:06Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "hidroh/cucumber-api",
+    "github_url": "https://github.com/hidroh/cucumber-api",
+    "validated_at": "2026-04-07T11:00:26Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "huddlz-hq/cucumber",
+    "github_url": "https://github.com/huddlz-hq/cucumber",
+    "validated_at": "2026-04-07T11:04:57Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "12",
+    "feature_info": "12 .feature files found"
+  },
+  {
+    "name": "hydrogen18/stalecucumber",
+    "github_url": "https://github.com/hydrogen18/stalecucumber",
+    "validated_at": "2026-04-07T11:00:30Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "igniteram/protractor-cucumber-allure",
+    "github_url": "https://github.com/igniteram/protractor-cucumber-allure",
+    "validated_at": "2026-04-07T10:56:32Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "4",
+    "feature_info": "4 .feature files found"
+  },
+  {
+    "name": "igniteram/protractor-cucumber-typescript",
+    "github_url": "https://github.com/igniteram/protractor-cucumber-typescript",
+    "validated_at": "2026-04-07T10:55:31Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "4",
+    "feature_info": "4 .feature files found"
+  },
+  {
+    "name": "igniteram/puppeteer-cucumber-typescript",
+    "github_url": "https://github.com/igniteram/puppeteer-cucumber-typescript",
+    "validated_at": "2026-04-07T10:55:17Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "iguanacucumber/highlight-actions.nvim",
+    "github_url": "https://github.com/iguanacucumber/highlight-actions.nvim",
+    "validated_at": "2026-04-07T11:04:19Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "iguanacucumber/magazine.nvim",
+    "github_url": "https://github.com/iguanacucumber/magazine.nvim",
+    "validated_at": "2026-04-07T11:04:21Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "jabberbees/ecucumber",
+    "github_url": "https://github.com/jabberbees/ecucumber",
+    "validated_at": "2026-04-07T11:03:51Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "jagoral/cucumber.js",
+    "github_url": "https://github.com/jagoral/cucumber.js",
+    "validated_at": "2026-04-07T11:04:11Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "jakubsob/cucumber",
+    "github_url": "https://github.com/jakubsob/cucumber",
+    "validated_at": "2026-04-07T11:04:44Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "28",
+    "feature_info": "28 .feature files found"
+  },
+  {
+    "name": "jambit/wdio-cucumber-selected-steps",
+    "github_url": "https://github.com/jambit/wdio-cucumber-selected-steps",
+    "validated_at": "2026-04-07T10:55:38Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "jameersayad/selenium-cucumber-framework",
+    "github_url": "https://github.com/jameersayad/selenium-cucumber-framework",
+    "validated_at": "2026-04-07T11:04:18Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "jamesbarker/cucumber-appium-android",
+    "github_url": "https://github.com/jamesbarker/cucumber-appium-android",
+    "validated_at": "2026-04-07T10:59:16Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "jasonm/cucumber-holygrail",
+    "github_url": "https://github.com/jasonm/cucumber-holygrail",
+    "validated_at": "2026-04-07T10:58:33Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "jayzes/cucumber-api-steps",
+    "github_url": "https://github.com/jayzes/cucumber-api-steps",
+    "validated_at": "2026-04-07T11:00:07Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "4",
+    "feature_info": "4 .feature files found"
+  },
+  {
+    "name": "jbpros/cucumber",
+    "github_url": "https://github.com/jbpros/cucumber",
+    "validated_at": "2026-04-07T10:59:04Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "167",
+    "feature_info": "167 .feature files found"
+  },
+  {
+    "name": "jbpros/cucumber-js-example",
+    "github_url": "https://github.com/jbpros/cucumber-js-example",
+    "validated_at": "2026-04-07T10:55:52Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "jecklgamis/cucumber-jvm-kotlin-example",
+    "github_url": "https://github.com/jecklgamis/cucumber-jvm-kotlin-example",
+    "validated_at": "2026-04-07T11:05:04Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "jecklgamis/cucumber-jvm-scala-example",
+    "github_url": "https://github.com/jecklgamis/cucumber-jvm-scala-example",
+    "validated_at": "2026-04-07T11:03:33Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "jenkinsci/cucumber-living-documentation-plugin",
+    "github_url": "https://github.com/jenkinsci/cucumber-living-documentation-plugin",
+    "validated_at": "2026-04-07T10:54:33Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "jenkinsci/cucumber-reports-plugin",
+    "github_url": "https://github.com/jenkinsci/cucumber-reports-plugin",
+    "validated_at": "2026-04-07T10:53:28Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "jenkinsci/cucumber-testresult-plugin",
+    "github_url": "https://github.com/jenkinsci/cucumber-testresult-plugin",
+    "validated_at": "2026-04-07T10:53:35Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "jeremyb/protractor-cucumber-tutorial",
+    "github_url": "https://github.com/jeremyb/protractor-cucumber-tutorial",
+    "validated_at": "2026-04-07T10:56:11Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "jeromebenois/play-cucumber",
+    "github_url": "https://github.com/jeromebenois/play-cucumber",
+    "validated_at": "2026-04-07T10:53:14Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "jerseysu/xcuitest_cucumberish",
+    "github_url": "https://github.com/jerseysu/xcuitest_cucumberish",
+    "validated_at": "2026-04-07T10:54:58Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "jlagerweij/cucumber-kotlin",
+    "github_url": "https://github.com/jlagerweij/cucumber-kotlin",
+    "validated_at": "2026-04-07T11:00:32Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "jmarti-theinit/cypress-cucumber-example",
+    "github_url": "https://github.com/jmarti-theinit/cypress-cucumber-example",
+    "validated_at": "2026-04-07T10:57:35Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "jnewland/cucumber-newrelic",
+    "github_url": "https://github.com/jnewland/cucumber-newrelic",
+    "validated_at": "2026-04-07T10:58:31Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "joanesquivel/cypress-cucumber-boilerplate",
+    "github_url": "https://github.com/joanesquivel/cypress-cucumber-boilerplate",
+    "validated_at": "2026-04-07T11:02:13Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "john-doherty/selenium-cucumber-js",
+    "github_url": "https://github.com/john-doherty/selenium-cucumber-js",
+    "validated_at": "2026-04-07T10:57:47Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "josephwilk/cucumber_cocktails",
+    "github_url": "https://github.com/josephwilk/cucumber_cocktails",
+    "validated_at": "2026-04-07T10:58:23Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "jperl/karma-cucumber",
+    "github_url": "https://github.com/jperl/karma-cucumber",
+    "validated_at": "2026-04-07T10:55:58Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "jwarykowski/capybara-cucumber-ruby-kickstarter",
+    "github_url": "https://github.com/jwarykowski/capybara-cucumber-ruby-kickstarter",
+    "validated_at": "2026-04-07T10:59:34Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "jwarykowski/selenium-cucumber-ruby-kickstarter",
+    "github_url": "https://github.com/jwarykowski/selenium-cucumber-ruby-kickstarter",
+    "validated_at": "2026-04-07T11:00:05Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "katalon-studio-samples/katalon-bdd-cucumber-tests",
+    "github_url": "https://github.com/katalon-studio-samples/katalon-bdd-cucumber-tests",
+    "validated_at": "2026-04-07T11:01:35Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "5",
+    "feature_info": "5 .feature files found"
+  },
+  {
+    "name": "kesor/p5-cucumber",
+    "github_url": "https://github.com/kesor/p5-cucumber",
+    "validated_at": "2026-04-07T11:03:37Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "kksure/etsy-cucumber",
+    "github_url": "https://github.com/kksure/etsy-cucumber",
+    "validated_at": "2026-04-07T10:58:55Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "kowalcj0/cucumber-testng-parallel-selenium",
+    "github_url": "https://github.com/kowalcj0/cucumber-testng-parallel-selenium",
+    "validated_at": "2026-04-07T10:53:46Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "4",
+    "feature_info": "4 .feature files found"
+  },
+  {
+    "name": "kozhevnikov/cucumber-pretty",
+    "github_url": "https://github.com/kozhevnikov/cucumber-pretty",
+    "validated_at": "2026-04-07T10:57:12Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "14",
+    "feature_info": "14 .feature files found"
+  },
+  {
+    "name": "kucaahbe/cucumber-websteps",
+    "github_url": "https://github.com/kucaahbe/cucumber-websteps",
+    "validated_at": "2026-04-07T10:59:02Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "lambdaisland/kaocha-cucumber",
+    "github_url": "https://github.com/lambdaisland/kaocha-cucumber",
+    "validated_at": "2026-04-07T11:04:02Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "lambdatest/capybara-cucumber-ruby",
+    "github_url": "https://github.com/lambdatest/capybara-cucumber-ruby",
+    "validated_at": "2026-04-07T11:02:02Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "lambdatest/cucumber-testng-sample",
+    "github_url": "https://github.com/lambdatest/cucumber-testng-sample",
+    "validated_at": "2026-04-07T11:01:58Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "lambdatest/nodejs-cucumber-selenium",
+    "github_url": "https://github.com/lambdatest/nodejs-cucumber-selenium",
+    "validated_at": "2026-04-07T11:02:00Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "leeonky/jfactory-cucumber",
+    "github_url": "https://github.com/leeonky/jfactory-cucumber",
+    "validated_at": "2026-04-07T11:02:20Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "9",
+    "feature_info": "9 .feature files found"
+  },
+  {
+    "name": "lewismj/cucumber",
+    "github_url": "https://github.com/lewismj/cucumber",
+    "validated_at": "2026-04-07T11:03:28Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "7",
+    "feature_info": "7 .feature files found"
+  },
+  {
+    "name": "luciemars/cucumber-java-selenium-webdriver-example",
+    "github_url": "https://github.com/luciemars/cucumber-java-selenium-webdriver-example",
+    "validated_at": "2026-04-07T10:56:27Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "lykmapipo/nodejs-cucumber-sample",
+    "github_url": "https://github.com/lykmapipo/nodejs-cucumber-sample",
+    "validated_at": "2026-04-07T10:56:30Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "machzqcq/cucumber-jvm-template",
+    "github_url": "https://github.com/machzqcq/cucumber-jvm-template",
+    "validated_at": "2026-04-07T10:57:27Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "machzqcq/cucumberjvmexamples",
+    "github_url": "https://github.com/machzqcq/cucumberjvmexamples",
+    "validated_at": "2026-04-07T10:53:51Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "27",
+    "feature_info": "27 .feature files found"
+  },
+  {
+    "name": "maciejmaciejewski/azure-pipelines-cucumber",
+    "github_url": "https://github.com/maciejmaciejewski/azure-pipelines-cucumber",
+    "validated_at": "2026-04-07T11:01:47Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "magic-cucumber/Pixiv-MultiPlatform",
+    "github_url": "https://github.com/magic-cucumber/Pixiv-MultiPlatform",
+    "validated_at": "2026-04-07T11:04:53Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "makandra/cucumber_factory",
+    "github_url": "https://github.com/makandra/cucumber_factory",
+    "validated_at": "2026-04-07T11:00:24Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "makandra/cucumber_spinner",
+    "github_url": "https://github.com/makandra/cucumber_spinner",
+    "validated_at": "2026-04-07T10:59:30Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "marketionist/protractor-cucumber-steps",
+    "github_url": "https://github.com/marketionist/protractor-cucumber-steps",
+    "validated_at": "2026-04-07T10:57:16Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "marketionist/testcafe-cucumber-steps",
+    "github_url": "https://github.com/marketionist/testcafe-cucumber-steps",
+    "validated_at": "2026-04-07T11:00:33Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "4",
+    "feature_info": "4 .feature files found"
+  },
+  {
+    "name": "martinciu/fuubar-cucumber",
+    "github_url": "https://github.com/martinciu/fuubar-cucumber",
+    "validated_at": "2026-04-07T10:59:50Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "masterthought/jenkins-cucumber-jvm-reports-plugin",
+    "github_url": "https://github.com/masterthought/jenkins-cucumber-jvm-reports-plugin",
+    "validated_at": "2026-04-07T10:59:06Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "mathanpec/react-native-detox-cucumber",
+    "github_url": "https://github.com/mathanpec/react-native-detox-cucumber",
+    "validated_at": "2026-04-07T10:57:41Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "matt-b/cucumber-js-selenium-webdriver-example",
+    "github_url": "https://github.com/matt-b/cucumber-js-selenium-webdriver-example",
+    "validated_at": "2026-04-07T10:56:49Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "matthewpietal/eclipse-plugin-for-cucumber",
+    "github_url": "https://github.com/matthewpietal/eclipse-plugin-for-cucumber",
+    "validated_at": "2026-04-07T10:53:19Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "mavdi/grunt-cucumberjs",
+    "github_url": "https://github.com/mavdi/grunt-cucumberjs",
+    "validated_at": "2026-04-07T10:56:57Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "mechero/spring-boot-cucumber",
+    "github_url": "https://github.com/mechero/spring-boot-cucumber",
+    "validated_at": "2026-04-07T10:58:08Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "membase/cucumberl",
+    "github_url": "https://github.com/membase/cucumberl",
+    "validated_at": "2026-04-07T11:03:49Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "6",
+    "feature_info": "6 .feature files found"
+  },
+  {
+    "name": "meyoung/cucumber_restassured",
+    "github_url": "https://github.com/meyoung/cucumber_restassured",
+    "validated_at": "2026-04-07T10:54:39Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "miksturait/cucumber_fm-plugin",
+    "github_url": "https://github.com/miksturait/cucumber_fm-plugin",
+    "validated_at": "2026-04-07T10:59:09Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "14",
+    "feature_info": "14 .feature files found"
+  },
+  {
+    "name": "mjul/cucumber-tutorial",
+    "github_url": "https://github.com/mjul/cucumber-tutorial",
+    "validated_at": "2026-04-07T11:03:47Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "mocoso/cucumber-screenshot",
+    "github_url": "https://github.com/mocoso/cucumber-screenshot",
+    "validated_at": "2026-04-07T10:58:39Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "moduscreateorg/cucumber-watir",
+    "github_url": "https://github.com/moduscreateorg/cucumber-watir",
+    "validated_at": "2026-04-07T10:59:55Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "mosclofri/cucumber-ui-automation-framework",
+    "github_url": "https://github.com/mosclofri/cucumber-ui-automation-framework",
+    "validated_at": "2026-04-07T10:54:23Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "mosclofri/cucumber-ui-automation-test",
+    "github_url": "https://github.com/mosclofri/cucumber-ui-automation-test",
+    "validated_at": "2026-04-07T10:54:37Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "4",
+    "feature_info": "4 .feature files found"
+  },
+  {
+    "name": "mpinardi/cucumber-performance",
+    "github_url": "https://github.com/mpinardi/cucumber-performance",
+    "validated_at": "2026-04-07T11:01:49Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "mucsi96/nightwatch-cucumber",
+    "github_url": "https://github.com/mucsi96/nightwatch-cucumber",
+    "validated_at": "2026-04-07T10:57:37Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "18",
+    "feature_info": "18 .feature files found"
+  },
+  {
+    "name": "muralco/pickled-cucumber",
+    "github_url": "https://github.com/muralco/pickled-cucumber",
+    "validated_at": "2026-04-07T11:00:35Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "24",
+    "feature_info": "24 .feature files found"
+  },
+  {
+    "name": "mvallebr/bdd-java-cucumber-selenium",
+    "github_url": "https://github.com/mvallebr/bdd-java-cucumber-selenium",
+    "validated_at": "2026-04-07T10:53:25Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "napcs/cucumber_watir",
+    "github_url": "https://github.com/napcs/cucumber_watir",
+    "validated_at": "2026-04-07T10:58:44Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "4",
+    "feature_info": "4 .feature files found"
+  },
+  {
+    "name": "naveenanimation20/latestcucumber6withpom",
+    "github_url": "https://github.com/naveenanimation20/latestcucumber6withpom",
+    "validated_at": "2026-04-07T11:00:43Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "4",
+    "feature_info": "4 .feature files found"
+  },
+  {
+    "name": "nazmulb/cucumber",
+    "github_url": "https://github.com/nazmulb/cucumber",
+    "validated_at": "2026-04-07T10:57:00Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "4",
+    "feature_info": "4 .feature files found"
+  },
+  {
+    "name": "netzpirat/guard-cucumber",
+    "github_url": "https://github.com/netzpirat/guard-cucumber",
+    "validated_at": "2026-04-07T10:59:23Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "nguyenandrew/enzyme-cucumber-react",
+    "github_url": "https://github.com/nguyenandrew/enzyme-cucumber-react",
+    "validated_at": "2026-04-07T10:56:43Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "nicholasjackson/protractor-cucumber-example",
+    "github_url": "https://github.com/nicholasjackson/protractor-cucumber-example",
+    "validated_at": "2026-04-07T10:56:04Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "nikolaymatrosov/cucumber-go",
+    "github_url": "https://github.com/nikolaymatrosov/cucumber-go",
+    "validated_at": "2026-04-07T11:04:24Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "nilswloka/lein-cucumber",
+    "github_url": "https://github.com/nilswloka/lein-cucumber",
+    "validated_at": "2026-04-07T11:03:55Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "nstielau/cucumber-varnishtest",
+    "github_url": "https://github.com/nstielau/cucumber-varnishtest",
+    "validated_at": "2026-04-07T10:59:37Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "omprakashchavan01/appium-cucumberbdd",
+    "github_url": "https://github.com/omprakashchavan01/appium-cucumberbdd",
+    "validated_at": "2026-04-07T11:02:57Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "omprakashchavan01/appium-cucumberbdd-testng",
+    "github_url": "https://github.com/omprakashchavan01/appium-cucumberbdd-testng",
+    "validated_at": "2026-04-07T11:02:55Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "ortonikc/playwright_cucumber_ts",
+    "github_url": "https://github.com/ortonikc/playwright_cucumber_ts",
+    "validated_at": "2026-04-07T11:02:44Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "pactumjs/pactum-cucumber-boilerplate",
+    "github_url": "https://github.com/pactumjs/pactum-cucumber-boilerplate",
+    "validated_at": "2026-04-07T11:02:07Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "paolodona/cucumber_growler",
+    "github_url": "https://github.com/paolodona/cucumber_growler",
+    "validated_at": "2026-04-07T10:58:19Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "patheard/cucumber-puppeteer",
+    "github_url": "https://github.com/patheard/cucumber-puppeteer",
+    "validated_at": "2026-04-07T10:57:46Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "30",
+    "feature_info": "30 .feature files found"
+  },
+  {
+    "name": "patrickarlt/cucumberjs-example",
+    "github_url": "https://github.com/patrickarlt/cucumberjs-example",
+    "validated_at": "2026-04-07T10:55:59Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "petems/cucumber-puppet",
+    "github_url": "https://github.com/petems/cucumber-puppet",
+    "validated_at": "2026-04-07T10:59:20Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "14",
+    "feature_info": "14 .feature files found"
+  },
+  {
+    "name": "petems/cucumber-puppet.example",
+    "github_url": "https://github.com/petems/cucumber-puppet.example",
+    "validated_at": "2026-04-07T10:59:21Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "pherkin/test-bdd-cucumber-perl",
+    "github_url": "https://github.com/pherkin/test-bdd-cucumber-perl",
+    "validated_at": "2026-04-07T11:03:39Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "11",
+    "feature_info": "11 .feature files found"
+  },
+  {
+    "name": "philips-software/amp-cucumber-cpp-runner",
+    "github_url": "https://github.com/philips-software/amp-cucumber-cpp-runner",
+    "validated_at": "2026-04-07T11:04:39Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "68",
+    "feature_info": "68 .feature files found"
+  },
+  {
+    "name": "porscheinformatik/cucumber-report-db",
+    "github_url": "https://github.com/porscheinformatik/cucumber-report-db",
+    "validated_at": "2026-04-07T10:53:32Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "5",
+    "feature_info": "5 .feature files found"
+  },
+  {
+    "name": "predixdev/predix-bdd-cucumber",
+    "github_url": "https://github.com/predixdev/predix-bdd-cucumber",
+    "validated_at": "2026-04-07T10:54:11Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "priyankshah217/appiumcucumbertest",
+    "github_url": "https://github.com/priyankshah217/appiumcucumbertest",
+    "validated_at": "2026-04-07T10:54:16Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "proffalken/cucumber-vhost",
+    "github_url": "https://github.com/proffalken/cucumber-vhost",
+    "validated_at": "2026-04-07T10:59:39Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "protractor-cucumber-framework/protractor-cucumber-framework",
+    "github_url": "https://github.com/protractor-cucumber-framework/protractor-cucumber-framework",
+    "validated_at": "2026-04-07T10:58:06Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "5",
+    "feature_info": "5 .feature files found"
+  },
+  {
+    "name": "prystupa/scala-cucumber-matching-engine",
+    "github_url": "https://github.com/prystupa/scala-cucumber-matching-engine",
+    "validated_at": "2026-04-07T11:03:24Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "34",
+    "feature_info": "34 .feature files found"
+  },
+  {
+    "name": "punkisdead/lein-cucumber",
+    "github_url": "https://github.com/punkisdead/lein-cucumber",
+    "validated_at": "2026-04-07T11:03:56Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "pzavolinsky/react-cucumber",
+    "github_url": "https://github.com/pzavolinsky/react-cucumber",
+    "validated_at": "2026-04-07T10:55:15Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "5",
+    "feature_info": "5 .feature files found"
+  },
+  {
+    "name": "q3k/cucumber",
+    "github_url": "https://github.com/q3k/cucumber",
+    "validated_at": "2026-04-07T11:02:33Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "qaPaschalE/k6-cucumber-steps",
+    "github_url": "https://github.com/qaPaschalE/k6-cucumber-steps",
+    "validated_at": "2026-04-07T11:05:02Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "qaPaschalE/playwright-cucumber-ts-steps",
+    "github_url": "https://github.com/qaPaschalE/playwright-cucumber-ts-steps",
+    "validated_at": "2026-04-07T11:05:01Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "12",
+    "feature_info": "12 .feature files found"
+  },
+  {
+    "name": "quarkiverse/quarkus-cucumber",
+    "github_url": "https://github.com/quarkiverse/quarkus-cucumber",
+    "validated_at": "2026-04-07T11:02:53Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "5",
+    "feature_info": "5 .feature files found"
+  },
+  {
+    "name": "qubit/cucumber-eclipse-plugin",
+    "github_url": "https://github.com/qubit/cucumber-eclipse-plugin",
+    "validated_at": "2026-04-07T10:53:03Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "qubit/cucumber-netbeans-plugin",
+    "github_url": "https://github.com/qubit/cucumber-netbeans-plugin",
+    "validated_at": "2026-04-07T10:53:01Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "36",
+    "feature_info": "36 .feature files found"
+  },
+  {
+    "name": "rahulrathore44/seleniumcucumber",
+    "github_url": "https://github.com/rahulrathore44/seleniumcucumber",
+    "validated_at": "2026-04-07T11:02:26Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "4",
+    "feature_info": "4 .feature files found"
+  },
+  {
+    "name": "railsapps/rails3-devise-rspec-cucumber",
+    "github_url": "https://github.com/railsapps/rails3-devise-rspec-cucumber",
+    "validated_at": "2026-04-07T10:59:57Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "5",
+    "feature_info": "5 .feature files found"
+  },
+  {
+    "name": "raldred/cucumber_textmate",
+    "github_url": "https://github.com/raldred/cucumber_textmate",
+    "validated_at": "2026-04-07T10:58:27Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "reportportal/agent-java-cucumber",
+    "github_url": "https://github.com/reportportal/agent-java-cucumber",
+    "validated_at": "2026-04-07T10:54:31Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "22",
+    "feature_info": "22 .feature files found"
+  },
+  {
+    "name": "reportportal/agent-js-cucumber",
+    "github_url": "https://github.com/reportportal/agent-js-cucumber",
+    "validated_at": "2026-04-07T11:03:00Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "roman/merb_cucumber",
+    "github_url": "https://github.com/roman/merb_cucumber",
+    "validated_at": "2026-04-07T10:58:21Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "rquellh/testcafe-cucumber",
+    "github_url": "https://github.com/rquellh/testcafe-cucumber",
+    "validated_at": "2026-04-07T10:57:04Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "rubenjgarcia/cucumber-rest-steps",
+    "github_url": "https://github.com/rubenjgarcia/cucumber-rest-steps",
+    "validated_at": "2026-04-07T10:54:41Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "s9tpepper/grunt-cucumber-js",
+    "github_url": "https://github.com/s9tpepper/grunt-cucumber-js",
+    "validated_at": "2026-04-07T10:56:36Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "s9tpepper/karma-cucumberjs",
+    "github_url": "https://github.com/s9tpepper/karma-cucumberjs",
+    "validated_at": "2026-04-07T10:58:13Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "saasbook/hw-bdd-cucumber",
+    "github_url": "https://github.com/saasbook/hw-bdd-cucumber",
+    "validated_at": "2026-04-07T11:00:22Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "sahajamit/cucumber-jvm-testng-integration",
+    "github_url": "https://github.com/sahajamit/cucumber-jvm-testng-integration",
+    "validated_at": "2026-04-07T10:54:45Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "sameer49/selenium-cucumber-ruby",
+    "github_url": "https://github.com/sameer49/selenium-cucumber-ruby",
+    "validated_at": "2026-04-07T10:59:32Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "17",
+    "feature_info": "17 .feature files found"
+  },
+  {
+    "name": "samvloeberghs/protractor-gherkin-cucumberjs-angular",
+    "github_url": "https://github.com/samvloeberghs/protractor-gherkin-cucumberjs-angular",
+    "validated_at": "2026-04-07T10:55:10Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "4",
+    "feature_info": "4 .feature files found"
+  },
+  {
+    "name": "sauce-archives/java-cucumberjvm-junit-selenium",
+    "github_url": "https://github.com/sauce-archives/java-cucumberjvm-junit-selenium",
+    "validated_at": "2026-04-07T10:54:09Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "4",
+    "feature_info": "4 .feature files found"
+  },
+  {
+    "name": "sbt/sbt-cucumber",
+    "github_url": "https://github.com/sbt/sbt-cucumber",
+    "validated_at": "2026-04-07T11:03:29Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "scalefactory/vagrant-cucumber",
+    "github_url": "https://github.com/scalefactory/vagrant-cucumber",
+    "validated_at": "2026-04-07T11:00:20Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "searls/remote-capybara-cucumber-example",
+    "github_url": "https://github.com/searls/remote-capybara-cucumber-example",
+    "validated_at": "2026-04-07T10:59:00Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "sebaslogen/espresso-cucumber",
+    "github_url": "https://github.com/sebaslogen/espresso-cucumber",
+    "validated_at": "2026-04-07T10:54:01Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "selenide-examples/cucumber",
+    "github_url": "https://github.com/selenide-examples/cucumber",
+    "validated_at": "2026-04-07T10:53:57Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "selenium-cucumber/selenium-cucumber-java",
+    "github_url": "https://github.com/selenium-cucumber/selenium-cucumber-java",
+    "validated_at": "2026-04-07T10:54:05Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "serenity-bdd/serenity-cucumber",
+    "github_url": "https://github.com/serenity-bdd/serenity-cucumber",
+    "validated_at": "2026-04-07T11:01:22Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "72",
+    "feature_info": "72 .feature files found"
+  },
+  {
+    "name": "serenity-bdd/serenity-cucumber-starter",
+    "github_url": "https://github.com/serenity-bdd/serenity-cucumber-starter",
+    "validated_at": "2026-04-07T10:54:29Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "serenity-js/serenity-js-cucumber-playwright-template",
+    "github_url": "https://github.com/serenity-js/serenity-js-cucumber-playwright-template",
+    "validated_at": "2026-04-07T11:02:36Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "serenity-js/serenity-js-cucumber-webdriverio-template",
+    "github_url": "https://github.com/serenity-js/serenity-js-cucumber-webdriverio-template",
+    "validated_at": "2026-04-07T11:01:51Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "sgrove/cucumber_sauce",
+    "github_url": "https://github.com/sgrove/cucumber_sauce",
+    "validated_at": "2026-04-07T10:58:41Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "shashikant86/cucumber-appium",
+    "github_url": "https://github.com/shashikant86/cucumber-appium",
+    "validated_at": "2026-04-07T10:55:03Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "simittomar/wdio-cucumber-parallel-execution",
+    "github_url": "https://github.com/simittomar/wdio-cucumber-parallel-execution",
+    "validated_at": "2026-04-07T10:57:52Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "simondean/parallel-cucumber-js",
+    "github_url": "https://github.com/simondean/parallel-cucumber-js",
+    "validated_at": "2026-04-07T10:56:37Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "31",
+    "feature_info": "31 .feature files found"
+  },
+  {
+    "name": "singram/cucumber_characteristics",
+    "github_url": "https://github.com/singram/cucumber_characteristics",
+    "validated_at": "2026-04-07T10:59:43Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "7",
+    "feature_info": "7 .feature files found"
+  },
+  {
+    "name": "sitepoint-editors/intro-to-cucumber.js",
+    "github_url": "https://github.com/sitepoint-editors/intro-to-cucumber.js",
+    "validated_at": "2026-04-07T10:56:29Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "12",
+    "feature_info": "12 .feature files found"
+  },
+  {
+    "name": "skipoleschris/cucumber-sbt-plugin",
+    "github_url": "https://github.com/skipoleschris/cucumber-sbt-plugin",
+    "validated_at": "2026-04-07T11:03:22Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "skipoleschris/xsbt-cucumber-plugin",
+    "github_url": "https://github.com/skipoleschris/xsbt-cucumber-plugin",
+    "validated_at": "2026-04-07T11:03:26Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "6",
+    "feature_info": "6 .feature files found"
+  },
+  {
+    "name": "spacialcircumstances/gradle-cucumber-reporting",
+    "github_url": "https://github.com/spacialcircumstances/gradle-cucumber-reporting",
+    "validated_at": "2026-04-07T11:01:37Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "sparkles-dev/angular-protractor-cucumber",
+    "github_url": "https://github.com/sparkles-dev/angular-protractor-cucumber",
+    "validated_at": "2026-04-07T10:56:39Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "spirosikmd/cucumber-puppeteer-example",
+    "github_url": "https://github.com/spirosikmd/cucumber-puppeteer-example",
+    "validated_at": "2026-04-07T10:57:09Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "spirosikmd/jest-cucumber-puppeteer-example",
+    "github_url": "https://github.com/spirosikmd/jest-cucumber-puppeteer-example",
+    "validated_at": "2026-04-07T10:57:23Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "spontoreau/typescript-cucumber-getting-started",
+    "github_url": "https://github.com/spontoreau/typescript-cucumber-getting-started",
+    "validated_at": "2026-04-07T10:55:14Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "ssense/node-cucumber-testrail-sync",
+    "github_url": "https://github.com/ssense/node-cucumber-testrail-sync",
+    "validated_at": "2026-04-07T10:55:26Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "17",
+    "feature_info": "17 .feature files found"
+  },
+  {
+    "name": "stabilitron/espresso-cucumber-example",
+    "github_url": "https://github.com/stabilitron/espresso-cucumber-example",
+    "validated_at": "2026-04-07T10:56:16Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "stjohnjohnson/cucumber-junit",
+    "github_url": "https://github.com/stjohnjohnson/cucumber-junit",
+    "validated_at": "2026-04-07T10:56:53Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "swtestacademy/appium-cucumber-testng-parallel-testing",
+    "github_url": "https://github.com/swtestacademy/appium-cucumber-testng-parallel-testing",
+    "validated_at": "2026-04-07T10:57:05Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "taisedias/selenium-cucumber",
+    "github_url": "https://github.com/taisedias/selenium-cucumber",
+    "validated_at": "2026-04-07T10:53:48Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "talios/cucumber-testng-factory",
+    "github_url": "https://github.com/talios/cucumber-testng-factory",
+    "validated_at": "2026-04-07T10:53:12Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "tallyb/cucumber-playwright",
+    "github_url": "https://github.com/tallyb/cucumber-playwright",
+    "validated_at": "2026-04-07T11:00:58Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "4",
+    "feature_info": "4 .feature files found"
+  },
+  {
+    "name": "taraktikos/cucumber-clojure",
+    "github_url": "https://github.com/taraktikos/cucumber-clojure",
+    "validated_at": "2026-04-07T10:58:11Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "temyers/cucumber-jvm-parallel-plugin",
+    "github_url": "https://github.com/temyers/cucumber-jvm-parallel-plugin",
+    "validated_at": "2026-04-07T10:53:55Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "92",
+    "feature_info": "92 .feature files found"
+  },
+  {
+    "name": "testhive/cucumber-capybara-template",
+    "github_url": "https://github.com/testhive/cucumber-capybara-template",
+    "validated_at": "2026-04-07T11:00:02Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "thebrainfamily/cypress-cucumber-example",
+    "github_url": "https://github.com/thebrainfamily/cypress-cucumber-example",
+    "validated_at": "2026-04-07T10:57:31Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "thebrainfamily/cypress-cucumber-preprocessor",
+    "github_url": "https://github.com/thebrainfamily/cypress-cucumber-preprocessor",
+    "validated_at": "2026-04-07T10:57:59Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "91",
+    "feature_info": "91 .feature files found"
+  },
+  {
+    "name": "thebrainfamily/cypress-cucumber-typescript-example",
+    "github_url": "https://github.com/thebrainfamily/cypress-cucumber-typescript-example",
+    "validated_at": "2026-04-07T11:01:20Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "thebrainfamily/cypress-cucumber-webpack-typescript-example",
+    "github_url": "https://github.com/thebrainfamily/cypress-cucumber-webpack-typescript-example",
+    "validated_at": "2026-04-07T10:57:11Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "thuss/standalone-cucumber",
+    "github_url": "https://github.com/thuss/standalone-cucumber",
+    "validated_at": "2026-04-07T10:59:53Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "1",
+    "feature_info": "1 .feature files found"
+  },
+  {
+    "name": "timjroberts/cucumber-js-tsflow",
+    "github_url": "https://github.com/timjroberts/cucumber-js-tsflow",
+    "validated_at": "2026-04-07T10:55:33Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "7",
+    "feature_info": "7 .feature files found"
+  },
+  {
+    "name": "tomdcc/geb-cucumber",
+    "github_url": "https://github.com/tomdcc/geb-cucumber",
+    "validated_at": "2026-04-07T11:01:31Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "4",
+    "feature_info": "4 .feature files found"
+  },
+  {
+    "name": "tristanmccarthy/cucumber-jvm-parallel",
+    "github_url": "https://github.com/tristanmccarthy/cucumber-jvm-parallel",
+    "validated_at": "2026-04-07T10:53:30Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "tsundberg/gradle-cucumber-runner",
+    "github_url": "https://github.com/tsundberg/gradle-cucumber-runner",
+    "validated_at": "2026-04-07T11:00:54Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "tychobrailleur/cucumber-jvm-examples",
+    "github_url": "https://github.com/tychobrailleur/cucumber-jvm-examples",
+    "validated_at": "2026-04-07T10:53:17Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "tyler-keith-thompson/cucumberswift",
+    "github_url": "https://github.com/tyler-keith-thompson/cucumberswift",
+    "validated_at": "2026-04-07T10:55:00Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "42",
+    "feature_info": "42 .feature files found"
+  },
+  {
+    "name": "vamsidarbhamulla/serenity-cucumber-bdd-screenplay",
+    "github_url": "https://github.com/vamsidarbhamulla/serenity-cucumber-bdd-screenplay",
+    "validated_at": "2026-04-07T11:04:23Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "6",
+    "feature_info": "6 .feature files found"
+  },
+  {
+    "name": "vbehar/openshift-cucumber",
+    "github_url": "https://github.com/vbehar/openshift-cucumber",
+    "validated_at": "2026-04-07T11:00:27Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "vbmacher/intellij-cucumber-scala",
+    "github_url": "https://github.com/vbmacher/intellij-cucumber-scala",
+    "validated_at": "2026-04-07T11:03:31Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "11",
+    "feature_info": "11 .feature files found"
+  },
+  {
+    "name": "vgamula/gulp-cucumber",
+    "github_url": "https://github.com/vgamula/gulp-cucumber",
+    "validated_at": "2026-04-07T10:57:07Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "vicky7230/cucumber",
+    "github_url": "https://github.com/vicky7230/cucumber",
+    "validated_at": "2026-04-07T10:54:35Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "vidmantas/cucumberator",
+    "github_url": "https://github.com/vidmantas/cucumberator",
+    "validated_at": "2026-04-07T10:59:28Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "12",
+    "feature_info": "12 .feature files found"
+  },
+  {
+    "name": "warleygabriel/demo-webdriverio-cucumber",
+    "github_url": "https://github.com/warleygabriel/demo-webdriverio-cucumber",
+    "validated_at": "2026-04-07T10:55:41Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "wasiqb/multiple-cucumber-html-reporter",
+    "github_url": "https://github.com/wasiqb/multiple-cucumber-html-reporter",
+    "validated_at": "2026-04-07T11:02:29Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "webdriverio-boneyard/wdio-cucumber-framework",
+    "github_url": "https://github.com/webdriverio-boneyard/wdio-cucumber-framework",
+    "validated_at": "2026-04-07T10:56:46Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "6",
+    "feature_info": "6 .feature files found"
+  },
+  {
+    "name": "webdriverio-community/wdio-cucumberjs-json-reporter",
+    "github_url": "https://github.com/webdriverio-community/wdio-cucumberjs-json-reporter",
+    "validated_at": "2026-04-07T11:01:02Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "webdriverio/cucumber-boilerplate",
+    "github_url": "https://github.com/webdriverio/cucumber-boilerplate",
+    "validated_at": "2026-04-07T10:57:56Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "30",
+    "feature_info": "30 .feature files found"
+  },
+  {
+    "name": "wswebcreation/multiple-cucumber-html-reporter",
+    "github_url": "https://github.com/wswebcreation/multiple-cucumber-html-reporter",
+    "validated_at": "2026-04-07T10:57:29Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "wswebcreation/protractor-cucumber-typescript-boilerplate",
+    "github_url": "https://github.com/wswebcreation/protractor-cucumber-typescript-boilerplate",
+    "validated_at": "2026-04-07T10:55:20Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "wswebcreation/protractor-multiple-cucumber-html-reporter-plugin",
+    "github_url": "https://github.com/wswebcreation/protractor-multiple-cucumber-html-reporter-plugin",
+    "validated_at": "2026-04-07T10:57:14Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  },
+  {
+    "name": "wswebcreation/wdio-cucumberjs-json-reporter",
+    "github_url": "https://github.com/wswebcreation/wdio-cucumberjs-json-reporter",
+    "validated_at": "2026-04-07T10:58:02Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "wswebcreation/wdio-multiple-cucumber-html-reporter",
+    "github_url": "https://github.com/wswebcreation/wdio-multiple-cucumber-html-reporter",
+    "validated_at": "2026-04-07T10:56:58Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "12",
+    "feature_info": "12 .feature files found"
+  },
+  {
+    "name": "xdissent/meteor-cucumber",
+    "github_url": "https://github.com/xdissent/meteor-cucumber",
+    "validated_at": "2026-04-07T11:03:42Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "3",
+    "feature_info": "3 .feature files found"
+  },
+  {
+    "name": "yazidisme/selenium-cucumber-framework",
+    "github_url": "https://github.com/yazidisme/selenium-cucumber-framework",
+    "validated_at": "2026-04-07T11:02:18Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "5",
+    "feature_info": "5 .feature files found"
+  },
+  {
+    "name": "zeevl/mocha-cucumber",
+    "github_url": "https://github.com/zeevl/mocha-cucumber",
+    "validated_at": "2026-04-07T11:03:40Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "false",
+    "feature_count": "0",
+    "feature_info": "No .feature files found"
+  },
+  {
+    "name": "zsoltfabok/cucumber-jvm-post",
+    "github_url": "https://github.com/zsoltfabok/cucumber-jvm-post",
+    "validated_at": "2026-04-07T10:53:10Z",
+    "is_accessible": "true",
+    "accessibility_info": "OK",
+    "has_features": "true",
+    "feature_count": "2",
+    "feature_info": "2 .feature files found"
+  }
+]
